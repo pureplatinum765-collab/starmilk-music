@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soup | STARMILK</title>
+<meta name="description" content="Add one kind line to yourself, or hold two true things at once.">
+<meta name="theme-color" content="#181f19">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png">
+<meta name="claude:search" content="A one-tap web app where you add one kind line about yourself to a golden soup pot, or hold two opposite truths together. Entries stay in your own browser. A gentle self-compassion journal.">
+<style>
+:root{--ink:#181f19;--pot:#0e1511;--paper:#f2e7d0;--dim:#cbbfa7;--honey:#d9aa4e;--line:#3f5040}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.55 system-ui,sans-serif}
+main{max-width:460px;margin:0 auto;padding:24px 20px 56px}
+h1{font:700 30px/1.2 Georgia,serif;margin:0 0 4px;text-align:center}
+.tabs{display:flex;gap:8px;margin:18px 0}
+button{font:inherit;cursor:pointer;min-height:48px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--paper);padding:0 18px}
+.tabs button{flex:1}
+.tabs button[aria-pressed=true],.go{background:var(--honey);border-color:var(--honey);color:var(--ink);font-weight:700}
+.pot{position:relative;height:150px;margin:0 auto 18px;width:220px;border:3px solid var(--honey);border-radius:18px 18px 100px 100px;overflow:hidden;background:var(--pot)}
+.broth{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(#f0cb7e,#b9852f);transition:height .8s}
+.count{text-align:center;color:var(--dim);margin:0 0 14px}
+label{display:block;font-weight:700;margin:12px 0 6px}
+textarea{width:100%;border-radius:16px;border:1px solid var(--line);background:var(--pot);color:var(--paper);font:inherit;padding:12px 14px}
+.go{width:100%;margin-top:12px}
+ul{list-style:none;padding:0;margin:22px 0}
+li{border-bottom:1px solid var(--line);padding:10px 2px;white-space:pre-wrap;overflow-wrap:anywhere}
+small{color:var(--dim);display:block}
+.foot{font-size:14px;color:var(--dim);text-align:center}
+a{color:var(--honey)}
+@media (prefers-reduced-motion:reduce){.broth{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<p><a href="/">STARMILK</a></p>
+<h1>Soup</h1>
+<p class="count" id="hint"></p>
+<div class="tabs"><button type="button" id="t-soup" aria-pressed="true">Soup</button><button type="button" id="t-paradox" aria-pressed="false">Paradox</button></div>
+<div class="pot" role="img" id="pot"><div class="broth" id="broth"></div></div>
+<p class="count" id="count" aria-live="polite"></p>
+<form id="f">
+<label for="a" id="la"></label>
+<textarea id="a" rows="2" required></textarea>
+<div id="second" hidden><label for="b">And this is also true</label><textarea id="b" rows="2"></textarea></div>
+<button class="go" id="go">Add it</button>
+</form>
+<ul id="list"></ul>
+<p class="foot">What you write stays in this browser. <button type="button" id="clear">Empty the pot</button></p>
+<p class="foot">Not therapy. In the US, call or text 988 if you need someone now.</p>
+</main>
+<script>
+const $=i=>document.getElementById(i),KEY='soup.v1';
+let items=[],mode='soup',armed=false;
+try{items=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(items))}catch(e){}};
+function draw(){
+  const p=mode==='paradox';
+  $('t-soup').setAttribute('aria-pressed',!p);$('t-paradox').setAttribute('aria-pressed',p);
+  $('hint').textContent=p?'Hold two things. You do not have to solve them.':'Unconditional positive regard, starting with you.';
+  $('la').textContent=p?'This is true':'One kind thing to yourself';
+  $('second').hidden=!p;$('b').required=p;
+  const n=items.length;
+  $('broth').style.height=Math.min(100,n?12+n*4:0)+'%';
+  $('pot').setAttribute('aria-label','Soup pot holding '+n+' drops');
+  $('count').textContent=n?n+(n===1?' drop':' drops')+' in the pot':'The pot is empty. Start it.';
+  $('list').replaceChildren(...items.filter(x=>x.m===mode).slice().reverse().map(x=>{
+    const li=document.createElement('li'),s=document.createElement('small');
+    li.textContent=x.b?x.a+'\nand also\n'+x.b:x.a;s.textContent=x.d;li.append(s);return li}));
+}
+$('t-soup').onclick=()=>{mode='soup';draw()};
+$('t-paradox').onclick=()=>{mode='paradox';draw()};
+$('f').onsubmit=e=>{e.preventDefault();const a=$('a').value.trim(),b=mode==='paradox'?$('b').value.trim():'';
+  if(!a||(mode==='paradox'&&!b))return;
+  items.push({m:mode,a,b,d:new Date().toLocaleDateString()});save();$('a').value=$('b').value='';draw()};
+$('clear').onclick=()=>{if(!armed){armed=true;$('clear').textContent='Tap again to erase all';return}
+  armed=false;items=[];save();$('clear').textContent='Empty the pot';draw()};
+const h=window.claude?.hot;
+h?.snapshot(()=>({mode,a:$('a').value,b:$('b').value}));
+const start=d=>{if(d&&d.mode){mode=d.mode;$('a').value=d.a||'';$('b').value=d.b||''}draw()};
+h?.ready?h.ready(start):start(h?.data??{});
+</script>
+</body>
+</html>
