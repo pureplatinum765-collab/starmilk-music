@@ -26,7 +26,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.2;margin:0 0 16px;text-wrap:balance}
 h1{font-size:clamp(38px,9vw,64px)}h2{font-size:28px}h3{font-size:19px;color:var(--soft)}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;padding:12px 8px}
-nav a{padding:10px 9px;text-decoration:none;color:var(--paper);font-size:14px}
+nav a{padding:10px 6px;text-decoration:none;color:var(--paper);font-size:13px}
 section,header{max-width:640px;margin:0 auto;padding:56px 22px}
 header{text-align:center;padding-top:24px}
 header img{width:200px;height:200px;object-fit:cover;border-radius:50%;border:2px solid var(--honey);margin-bottom:24px}
@@ -51,7 +51,7 @@ footer{text-align:center;padding:40px 22px;border-top:1px solid var(--line);colo
 </style>
 </head>
 <body>
-<nav aria-label="Main"><a href="#stream">Listen</a><a href="#our-story">Movement</a><a href="#support">Support</a><a href="#connect">Connect</a><a href="soup.html">Soup</a><a href="play.html">Play</a></nav>
+<nav aria-label="Main"><a href="#stream">Listen</a><a href="#our-story">Movement</a><a href="#support">Support</a><a href="#connect">Connect</a><a href="soup.html">Soup</a><a href="games.html">Games</a></nav>
 <header>
 <img src="star-wizard-400.webp" width="200" height="200" alt="The STARMILK star wizard in starry robes, dripping golden light">
 <h1>STARMILK</h1>
@@ -61,13 +61,9 @@ footer{text-align:center;padding:40px 22px;border-top:1px solid var(--line);colo
 <main>
 <section id="stream">
 <h2>Listen</h2>
-<iframe id="player" title="STARMILK player" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fstar-milk-645735333%2Fdna&color=%23d9aa4e"></iframe>
-<p id="now" aria-live="polite"><a id="open" href="https://soundcloud.com/star-milk-645735333/dna">Open this song on SoundCloud</a></p>
+<p>Press play on the bar below, or pick a song. <a href="visualizer.html">Open the visualizer</a></p>
 <h3>Start here</h3>
 <ul id="canon"><li><button type="button" data-cue="Elijah's water line"><span>Star on the Waterline</span><small>Elijah's water line</small></button></li><li><button type="button" data-cue="STARMILK DNA"><span>The Cathedral is Open</span><small>STARMILK DNA</small></button></li><li><button type="button" data-cue="HONEY IN THE WOUND"><span>Telepathic Honey in the Labs</span><small>HONEY IN THE WOUND</small></button></li><li><button type="button" data-cue="The Trembling Becomes the Truth"><span>The Tremble at the Canyon</span><small>The Trembling Becomes the Truth</small></button></li><li><button type="button" data-cue="The Orchard Remembers"><span>The Orchard at 6 AM</span><small>The Orchard Remembers</small></button></li></ul>
-<label for="q">Search every song</label>
-<input id="q" type="search" placeholder="River, honey, Elijah...">
-<ul id="all"></ul>
 <div class="chips"><a class="chip" href="https://open.spotify.com/artist/6ZJBd6IllHctGDa3GhbQnK">Spotify</a><a class="chip" href="https://music.apple.com/us/artist/starmilk/1849551724">Apple Music</a><a class="chip" href="https://www.youtube.com/@STARMILK-s5u">YouTube</a><a class="chip" href="https://soundcloud.com/star-milk-645735333">SoundCloud</a></div>
 </section>
 <section id="our-story">
@@ -105,30 +101,14 @@ footer{text-align:center;padding:40px 22px;border-top:1px solid var(--line);colo
 <h2>Connect</h2>
 <div class="chips"><a class="chip" href="https://www.instagram.com/starmilk_labz">Instagram</a><a class="chip" href="https://www.tiktok.com/@starmilk1">TikTok</a><a class="chip" href="https://www.youtube.com/@STARMILK-s5u">YouTube</a></div>
 <h3 style="margin-top:32px">Stay a while</h3>
-<p>The radio, living maze, orchard, breathing tools, maps, poem and games are all on the <a href="play.html">Play page</a>. There is also a <a href="visualizer.html">fullscreen visualizer</a>.</p>
+<p>The maze and other games are on the <a href="games.html">Games page</a>. The orchard, breathing tools, maps and poem are on the <a href="play.html">Play page</a>. There is also a <a href="visualizer.html">fullscreen visualizer</a>.</p>
 </section>
 </main>
 <footer>STARMILK is art and advocacy, not therapy. In the US you can call or text 988 for crisis support.<br>&copy; 2026 STARMILK</footer>
+<script src="player.js"></script>
 <script>
 if(/^#(human-maps|games|the-vision|the-poem|radio)$/.test(location.hash))location.replace('play.html'+location.hash);
-const player=document.getElementById('player'),open_=document.getElementById('open'),all=document.getElementById('all'),q=document.getElementById('q');
-let tracks=[];
-function play(name){
-  const t=tracks.find(x=>x.name.toLowerCase()===name.toLowerCase());
-  if(!t){location.href='https://soundcloud.com/star-milk-645735333';return}
-  player.src='https://w.soundcloud.com/player/?auto_play=true&color=%23d9aa4e&url='+encodeURIComponent(t.url);
-  open_.href=t.url; open_.textContent='Open "'+t.name+'" on SoundCloud';
-  player.scrollIntoView({block:'center'});
-}
-function show(){
-  const s=q.value.trim().toLowerCase();
-  all.replaceChildren(...tracks.filter(t=>s&&t.name.toLowerCase().includes(s)).map(t=>{
-    const li=document.createElement('li'),b=document.createElement('button');
-    b.type='button';b.textContent=t.name;b.onclick=()=>play(t.name);li.append(b);return li}));
-}
-document.querySelectorAll('[data-cue]').forEach(b=>b.onclick=()=>play(b.dataset.cue));
-q.oninput=show;
-fetch('starmilk-tracks.json').then(r=>r.json()).then(d=>{tracks=Array.isArray(d)?d:d.tracks;show()}).catch(()=>{});
+document.querySelectorAll('[data-cue]').forEach(b=>b.onclick=()=>SM.play(b.dataset.cue));
 </script>
 </body>
 </html>
