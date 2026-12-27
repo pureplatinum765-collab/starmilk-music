@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+<html lang="en" class="js" data-starmilk-rebuild="true">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STARMILK | Play</title>
+  <meta name="description" content="Born from the trembling. Raised by rivers. Where quantum physics meets the old ache and decides to dance. STARMILK — electronic music direct to fans." />
+  <link rel="canonical" href="https://starmilk.org/play.html" />
+  <meta name="theme-color" content="#0b0e1a" />
+  <meta name="starmilk-release" content="mothership-20261006a" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="STARMILK" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://starmilk.org/" />
+  <meta property="og:title" content="STARMILK | Cosmic Electronic Music" />
+  <meta property="og:description" content="Born from the trembling. Raised by rivers. Where quantum physics meets the old ache and decides to dance." />
+  <meta property="og:image" content="https://starmilk.org/star-wizard.jpg" />
+  <meta property="og:image:width" content="1344" />
+  <meta property="og:image:height" content="768" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="STARMILK | Cosmic Electronic Music" />
+  <meta name="twitter:description" content="Where quantum physics meets the old ache and decides to dance." />
+  <meta name="twitter:image" content="https://starmilk.org/star-wizard.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23c9944a'/%3E%3Cstop offset='50%25' stop-color='%236b5b8a'/%3E%3Cstop offset='100%25' stop-color='%234a5578'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points='50,5 61,35 95,35 68,57 79,91 50,70 21,91 32,57 5,35 39,35' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <!-- JSON-LD Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "STARMILK",
+    "url": "https://starmilk.org/",
+    "image": "https://starmilk.org/star-wizard.jpg",
+    "description": "Born from the trembling. Raised by rivers. Cosmic electronic music direct to fans.",
+    "genre": ["Electronic", "Ambient", "Experimental"],
+    "sameAs": [
+      "https://soundcloud.com/star-milk-645735333",
+      "https://www.youtube.com/@STARMILK-s5u",
+      "https://open.spotify.com/artist/6ZJBd6IllHctGDa3GhbQnK",
+      "https://music.apple.com/us/artist/starmilk/1849551724",
+      "https://www.instagram.com/starmilk_labz",
+      "https://www.tiktok.com/@starmilk1",
+      "https://patreon.com/STARMILKLABZ"
+    ],
+    "creator": {
+      "@type": "SoftwareApplication",
+      "name": "Perplexity Computer",
+      "url": "https://www.perplexity.ai/computer"
+    }
+  }
+  </script>
+
+  <script type="speculationrules">
+  {"prefetch": [{"source": "document", "where": {"href_matches": "/*"}, "eagerness": "conservative"}]}
+  </script>
+  <script src="parking-lot.js?v=mothership-20261006a" defer></script>
+
+  <!-- ═══ SENTRY ERROR MONITORING ═══ -->
+  <!--
+    To activate Sentry:
+    1. Go to https://starmilk.sentry.io/projects/new/
+    2. Select "Browser JavaScript" platform
+    3. Name the project "starmilk-music"
+    4. Copy the DSN from the setup page
+    5. Replace YOUR_DSN_HERE below with the DSN URL
+  -->
+  <script
+    src="https://browser.sentry-cdn.com/8.48.0/bundle.tracing.min.js"
+    crossorigin="anonymous"
+  ></script>
+  <script>
+    if (window.Sentry) {
+      Sentry.init({
+        dsn: 'https://ece80efc45ed6f59f48065b10f2e68eb@o4510310846103552.ingest.us.sentry.io/4511087284977664',
+        integrations: [Sentry.browserTracingIntegration()],
+        tracesSampleRate: 0.3,
+        replaysSessionSampleRate: 0.0,
+        replaysOnErrorSampleRate: 0.5,
+        environment: location.hostname === 'starmilk.org' ? 'production' : 'development',
+        allowUrls: [/starmilk\.org/, /pureplatinum765-collab\.github\.io/],
+        ignoreErrors: [
+          'ResizeObserver loop limit exceeded',
+          'Non-Error promise rejection captured',
+          /Loading chunk .* failed/,
+        ],
+        beforeSend(event) {
+          // Strip PII from URLs
+          if (event.request && event.request.url) {
+            event.request.url = event.request.url.split('?')[0];
+          }
+          return event;
+        },
+      });
+    }
+  </script>
+
+  <link rel="stylesheet" href="starmilk-refactor.css?v=sanctuary-motion-20261113b">
+</head>
+<body>
+<div class="paint-grain" aria-hidden="true"></div>
+
+<!-- Skip to content for accessibility -->
+<a href="#stream" class="skip-to-content">Skip to content</a>
+
+<noscript>
+  <div style="padding:2rem;text-align:center;background:#121827;color:#d5cfc2;font-family:sans-serif">
+    <h1>STARMILK</h1>
+    <p>This site requires JavaScript for the full experience. Please enable JavaScript or visit
+    <a href="https://soundcloud.com/star-milk-645735333" style="color:#c9944a">STARMILK on SoundCloud</a>.</p>
+  </div>
+</noscript>
+
+<div id="parking-lot-overlay" role="dialog" aria-modal="true" aria-label="Enter STARMILK">
+  <div class="parking-lot-stage" aria-hidden="true">
+    <span class="parking-lot-ring parking-lot-ring--one"></span>
+    <span class="parking-lot-ring parking-lot-ring--two"></span>
+    <span class="parking-lot-ring parking-lot-ring--three"></span>
+    <span class="parking-lot-ring parking-lot-ring--four"></span>
+    <div class="parking-lot-aperture">
+      <img id="parking-lot-portrait" class="parking-lot-portrait" src="star-wizard.webp" alt="" width="1344" height="768" fetchpriority="high" decoding="async" />
+    </div>
+  </div>
+  <canvas id="parking-lot-rain" aria-hidden="true"></canvas>
+  <div class="parking-lot-content">
+    <div class="parking-lot-copy">
+      <p class="parking-lot-line" id="parking-lot-line-1">STARMILK</p>
+      <p class="parking-lot-line" id="parking-lot-line-2">Welcome to the STARMILK mothership.</p>
+      <button id="parking-lot-ready" class="parking-lot-ready" type="button">Come on in</button>
+    </div>
+  </div>
+  <button id="parking-lot-skip" class="parking-lot-skip" type="button">Skip intro</button>
+</div>
+
+<!-- WebGL cosmic background -->
+<canvas id="starfield" aria-hidden="true"></canvas>
+<!-- 2D particle overlay (stars + gold particles) — created in JS if WebGL available -->
+
+<!-- Approved STARMILK rink tapestry: visual atmosphere only, never an interaction layer. -->
+<div class="starmilk-tapestry" aria-hidden="true">
+  <span class="tapestry-plate tapestry-plate--cosmic"></span>
+  <span class="tapestry-plate tapestry-plate--twilight"></span>
+  <span class="tapestry-plate tapestry-plate--moonlit"></span>
+  <span class="tapestry-plate tapestry-plate--rose"></span>
+  <span class="tapestry-plate tapestry-plate--ochre"></span>
+  <span class="tapestry-plate tapestry-plate--constellation"></span>
+</div>
+
+<div class="wrap" role="main">
+
+  <!-- Nav -->
+  <nav id="nav" aria-label="Main navigation">
+    <span class="nav-logo">STARMILK</span>
+    <button type="button" class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <line x1="3" y1="7" x2="21" y2="7"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="17" x2="21" y2="17"/>
+      </svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#stream">Listen</a></li>
+      <li><a href="#our-story">Story</a></li>
+      <li><a href="#human-maps">Maps</a></li>
+      <li><a href="#the-vision">Explore</a></li>
+      <li><a href="#games">Play</a></li>
+      <li><a href="#support">Support</a></li>
+      <li><a href="#connect">Connect</a></li>
+      <li><a href="visualizer.html" class="nav-visualizer-link">Visualizer
+        <svg viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="2.5"/></svg>
+      </a></li>
+      <li><button type="button" id="mood-ring-trigger" class="mood-ring-trigger" aria-label="Change mood"></button></li>
+    </ul>
+  </nav>
+
+  <!-- ═══ HERO ═══════════════════════════════════════════════════ -->
+  <section id="hero" data-mood-section="going-round" aria-label="Hero">
+<div class="hero-art" aria-hidden="true"></div>
+    <div class="nebula" aria-hidden="true"></div>
+
+    <!-- Sacred geometry rings -->
+    <div class="ring r1" aria-hidden="true"></div>
+    <div class="ring r2" aria-hidden="true"></div>
+    <div class="ring r3" aria-hidden="true"></div>
+    <div class="ring r4" aria-hidden="true"></div>
+
+    <!-- Dripping golden stars -->
+    <div class="hero-gstars" aria-hidden="true">
+      <span class="gstar">✦</span>
+      <span class="gstar">★</span>
+      <span class="gstar">✧</span>
+      <span class="gstar">✦</span>
+      <span class="gstar">★</span>
+      <span class="gstar">✧</span>
+      <span class="gstar">✦</span>
+    </div>
+
+    <p id="hero-synapse-status" class="hero-synapse-status" role="status" aria-live="polite" aria-atomic="true" data-state="rest">
+      <span id="synapse-state">The field is at rest</span>
+      <span id="synapse-track">Press play to awaken it</span>
+    </p>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Cosmic Electronic Music</p>
+      <h1 class="hero-title">STARMILK</h1>
+      <p class="hero-tagline">
+        Born from the trembling. Raised by rivers.<br>
+        Where quantum physics meets the old ache and decides to dance.<br>
+        <em>This is DNA remembering how to sing.</em><br>
+        Living mythology poured straight from the wound into the light.
+      </p>
+      <a href="#stream" class="btn">
+        Explore Music <span aria-hidden="true">&#8595;</span>
+      </a>
+      <a href="#our-story" class="hero-story-link">We are all STARMILK. Our story.</a>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <div class="scroll-pill"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">302</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">302 TRACKS DEEP</span>
+    </div>
+  </div>
+
+  <!-- ═══ STREAM & MASTERPIECE CANON ════════════════════════════ -->
+  <section id="stream" data-mood-section="going-round" aria-labelledby="stream-h">
+    <p class="quiet-teaching quiet-teaching--offset" aria-hidden="true">The song ends. The humming doesn&rsquo;t have to.</p>
+    <div class="section-inner">
+      <span class="label reveal">The Living Catalog · 2B2 Masterpiece Canon</span>
+      <h2 class="section-title reveal" id="stream-h">The Masterpiece Canon &amp; Streaming Doors</h2>
+      <p class="sub reveal">Five monumental compositions from the 2B2 devotional archive — synthesized from Gibran&rsquo;s river to the open cathedral. Tap any movement to listen in STARMILK Radio.</p>
+      
+      <div class="radio-section-actions reveal canon-actions">
+        <button type="button" class="btn" id="radio-section-open-btn">Open 323-Track Radio</button>
+        <a href="visualizer.html" class="btn btn-secondary">Fullscreen Visualizer &#8599;</a>
+      </div>
+
+      <div class="masterpiece-canon reveal" role="region" aria-label="Five Monumental Compositions">
+        <div class="canon-card reveal" data-track-cue="The Orchard Remembers">
+          <div class="canon-head">
+            <span class="canon-num" aria-hidden="true">I</span>
+            <div class="canon-meta">
+              <span class="canon-tag">Felt Piano · 74 BPM</span>
+              <h3 class="canon-title">The Orchard at 6 AM</h3>
+            </div>
+            <button type="button" class="canon-play-btn" data-track-cue="The Orchard Remembers" aria-label="Play The Orchard at 6 AM in Radio"><span class="canon-play-icon" aria-hidden="true">▶</span> Play in Radio</button>
+          </div>
+          <p class="canon-desc">The primordial inner child under the apple tree, collecting morning light before knowing pain had a name.</p>
+          <div class="kintsugi-seam" aria-hidden="true"></div>
+        </div>
+
+        <div class="canon-card reveal" data-track-cue="The Trembling Becomes the Truth">
+          <div class="canon-head">
+            <span class="canon-num" aria-hidden="true">II</span>
+            <div class="canon-meta">
+              <span class="canon-tag">Acoustic &amp; Cello · 84 BPM</span>
+              <h3 class="canon-title">The Tremble at the Canyon</h3>
+            </div>
+            <button type="button" class="canon-play-btn" data-track-cue="The Trembling Becomes the Truth" aria-label="Play The Tremble at the Canyon in Radio"><span class="canon-play-icon" aria-hidden="true">▶</span> Play in Radio</button>
+          </div>
+          <p class="canon-desc">The river meeting the terrifying ocean: &ldquo;How could a small river not fear disappearing? But it is not disappearing — it is becoming the ocean.&rdquo;</p>
+          <div class="kintsugi-seam" aria-hidden="true"></div>
+        </div>
+
+        <div class="canon-card reveal" data-track-cue="HONEY IN THE WOUND">
+          <div class="canon-head">
+            <span class="canon-num" aria-hidden="true">III</span>
+            <div class="canon-meta">
+              <span class="canon-tag">Funk Soul &amp; Rap · 96 BPM</span>
+              <h3 class="canon-title">Telepathic Honey in the Labs</h3>
+            </div>
+            <button type="button" class="canon-play-btn" data-track-cue="HONEY IN THE WOUND" aria-label="Play Telepathic Honey in the Labs in Radio"><span class="canon-play-icon" aria-hidden="true">▶</span> Play in Radio</button>
+          </div>
+          <p class="canon-desc">High-velocity quantum groove and wildfire flow: &ldquo;The glitch is the groove, the wound is the door. Something in the breaking knows what breaking&rsquo;s for.&rdquo;</p>
+          <div class="kintsugi-seam" aria-hidden="true"></div>
+        </div>
+
+        <div class="canon-card reveal" data-track-cue="Elijah's water line">
+          <div class="canon-head">
+            <span class="canon-num" aria-hidden="true">IV</span>
+            <div class="canon-meta">
+              <span class="canon-tag">Nocturnal Folk · 72 BPM</span>
+              <h3 class="canon-title">Star on the Waterline</h3>
+            </div>
+            <button type="button" class="canon-play-btn" data-track-cue="Elijah's water line" aria-label="Play Star on the Waterline in Radio"><span class="canon-play-icon" aria-hidden="true">▶</span> Play in Radio</button>
+          </div>
+          <p class="canon-desc">The Elijah memorial: celestial starlight on dark water. &ldquo;You were the star so the water could remember where the light went.&rdquo;</p>
+          <div class="kintsugi-seam" aria-hidden="true"></div>
+        </div>
+
+        <div class="canon-card reveal" data-track-cue="STARMILK DNA">
+          <div class="canon-head">
+            <span class="canon-num" aria-hidden="true">V</span>
+            <div class="canon-meta">
+              <span class="canon-tag">Warm Upright Soul · 76 BPM</span>
+              <h3 class="canon-title">The Cathedral is Open</h3>
+            </div>
+            <button type="button" class="canon-play-btn" data-track-cue="STARMILK DNA" aria-label="Play The Cathedral is Open in Radio"><span class="canon-play-icon" aria-hidden="true">▶</span> Play in Radio</button>
+          </div>
+          <p class="canon-desc">Tearing down the protective fence around the romantic self: &ldquo;The cathedral was always intact. I just forgot I was allowed inside.&rdquo;</p>
+          <div class="kintsugi-seam" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="stream-portals-label reveal">
+        <span class="label">Universal Streaming Doors</span>
+        <p class="stream-portals-sub">Also available across global digital distributors — pick a door and step in.</p>
+      </div>
+
+      <div class="grid">
+        <!-- YouTube — gold accent -->
+        <a class="card card-gold reveal" href="https://www.youtube.com/@STARMILK-s5u" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22.54 6.42A2.78 2.78 0 0 0 20.59 4.5C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.5C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" fill="#FF0000"/>
+              <polygon points="9.75,15.02 15.5,12 9.75,8.98" fill="#fff"/>
+            </svg>
+          </div>
+          <span class="card-plat">YouTube</span>
+          <h3>Visual Scriptures</h3>
+          <p>Visual journey through the quantum scripture. Every track is a doorway.</p>
+          <span class="card-arrow">Watch now &#8594;</span>
+        </a>
+
+        <!-- SoundCloud — teal accent -->
+        <a class="card card-teal reveal" href="https://soundcloud.com/star-milk-645735333" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="20" viewBox="0 0 120 50" aria-hidden="true">
+              <path d="M0 35c0 8.3 6.7 15 15 15s15-6.7 15-15V20C30 11.7 23.3 5 15 5 7.8 5 1.8 10 .3 17 .1 18 0 19 0 20v15z" fill="#FF5500"/>
+              <rect x="34" y="15" width="8" height="35" rx="4" fill="#FF5500"/>
+              <rect x="46" y="8" width="8" height="42" rx="4" fill="#FF5500"/>
+              <rect x="58" y="18" width="8" height="32" rx="4" fill="#FF5500"/>
+              <rect x="70" y="10" width="8" height="40" rx="4" fill="#FF5500"/>
+              <rect x="82" y="20" width="8" height="30" rx="4" fill="#FF5500"/>
+              <path d="M94 15c0-8.3 6.7-15 15-15s11 6.7 11 15v20c0 8.3-2.7 15-11 15s-15-6.7-15-15V15z" fill="#FF5500"/>
+            </svg>
+          </div>
+          <span class="card-plat">SoundCloud</span>
+          <h3>Full Catalog</h3>
+          <p>Full catalog of tracks, early releases, and community feedback.</p>
+          <span class="card-arrow">Listen free &#8594;</span>
+        </a>
+
+        <!-- Spotify -->
+        <a class="card reveal" href="https://open.spotify.com/artist/6ZJBd6IllHctGDa3GhbQnK?si=hmxemmVfSZaoB15C4Gd4Uw" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="12" fill="#1DB954"/>
+              <path d="M17.25 16.5a.75.75 0 0 1-.41-.12C14.77 15 12 14.45 8.74 15.06a.75.75 0 1 1-.28-1.47c3.63-.69 6.7-.07 9.2 1.56a.75.75 0 0 1-.41 1.35zm1.17-2.75a.94.94 0 0 1-.52-.16c-2.71-1.7-6.84-2.19-10.05-1.2a.938.938 0 0 1-.54-1.8c3.66-1.1 8.21-.56 11.33 1.38a.937.937 0 0 1-.22 1.78zm.1-2.87c-3.25-1.93-8.61-2.11-11.71-1.17a1.125 1.125 0 0 1-.65-2.15c3.56-1.08 9.47-.87 13.21 1.35a1.125 1.125 0 0 1-1.12 1.97z" fill="#fff"/>
+            </svg>
+          </div>
+          <span class="card-plat">Spotify</span>
+          <h3>Official Releases</h3>
+          <p>Official releases distributed through DistroKid.</p>
+          <span class="card-arrow">Open Spotify &#8594;</span>
+        </a>
+
+        <!-- Apple Music -->
+        <a class="card reveal" href="https://music.apple.com/us/artist/starmilk/1849551724" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+              <defs>
+                <linearGradient id="amlg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#b08a8a"/>
+                  <stop offset="100%" stop-color="#6b5b8a"/>
+                </linearGradient>
+              </defs>
+              <circle cx="12" cy="12" r="12" fill="url(#amlg)"/>
+              <path d="M16.5 7.5h-5a1 1 0 0 0-1 1v5.56A2.5 2.5 0 1 0 12 16.5V11h4v-1.5a2 2 0 0 0-2-2z" fill="#fff" opacity=".9"/>
+              <circle cx="10" cy="16" r="1.5" fill="#fff"/>
+            </svg>
+          </div>
+          <span class="card-plat">Apple Music</span>
+          <h3>High Fidelity</h3>
+          <p>High-quality audio streaming.</p>
+          <span class="card-arrow">Open Apple Music &#8594;</span>
+        </a>
+
+        <!-- Other Platforms — teal accent -->
+        <a class="card card-teal reveal" href="https://distrokid.com/" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" stroke="#0d9488" stroke-width="1.5"/>
+              <path d="M12 2a10 10 0 0 1 0 20M2 12h20M3.5 7h17M3.5 17h17" stroke="#0d9488" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="card-plat">All Platforms</span>
+          <h3>Everywhere Else</h3>
+          <p>Amazon Music, Tidal, and more via DistroKid.</p>
+          <span class="card-arrow">Discover more &#8594;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">∞</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">THE VISION LAYER</span>
+    </div>
+  </div>
+
+  <!-- ═══ OUR STORY / MOTHERSHIP COMMONS ═══════════════════════ -->
+  <section id="our-story" data-mood-section="tender" aria-labelledby="our-story-h">
+    <div class="section-inner">
+      <span class="label">The STARMILK Mothership</span>
+      <h2 class="section-title" id="our-story-h">We are all STARMILK.</h2>
+      <p class="mission-intro">Music, art, and room for each other. For the days we have something to celebrate, and the days we need a little light left on. You don&rsquo;t have to share the same story to find yourself in a song.</p>
+
+      <div class="mission-commons">
+        <article class="mission-panel mission-dna" id="starmilk-dna-origin">
+          <span class="mission-kicker">Origin signal</span>
+          <h3>STARMILK DNA</h3>
+          <p class="mission-lead">The song began with the pain of stigma and being misunderstood. The name kept getting bigger until it belonged to all of us.</p>
+          <p>STARMILK DNA is in us all. Not because our stories match, but because none of us can be seen whole from the outside.</p>
+          <a class="mission-listen-link" href="https://soundcloud.com/star-milk-645735333/dna" target="_blank" rel="noopener noreferrer">Listen to STARMILK DNA (acoustic) <span aria-hidden="true">&#8594;</span></a>
+        </article>
+
+        <article class="mission-panel mission-room">
+          <span class="mission-kicker">Room for each other</span>
+          <h3>A little light left on.</h3>
+          <p>We can be surrounded by people and still feel a world away. Sometimes a song crosses that distance. Sometimes a little love does.</p>
+          <p>When pain is changing the shape of someone&rsquo;s life, we want to notice the pain before turning it into a verdict about who they are. Accountability can stay. So can the possibility of understanding, repair, forgiveness, and love.</p>
+        </article>
+
+        <aside class="mission-panel mission-elijah" aria-label="Elijah Star tribute">
+          <span class="mission-kicker">The star in the name</span>
+          <h3>Elijah Star.</h3>
+          <p>This mission is still small, and there&rsquo;s a lot still evolving. But I know my passion will remain strong because of the star this is all named after.</p>
+          <p>He was one of the most misunderstood people I&rsquo;ve ever known, and it took his death and nine years to figure out just how misunderstood he was.</p>
+          <p class="mission-closing">May you rest in peace, brother.<br>I can hear you now.<br>Better than I ever could.</p>
+        </aside>
+      </div>
+
+      <p class="mission-return">The record keeps spinning. <a href="#the-vision">Keep going <span aria-hidden="true">&#8595;</span></a></p>
+    </div>
+  </section>
+  <!-- ══════════ HUMAN MAPS ══════════ -->
+  <section id="human-maps" class="human-maps" data-mood-section="tender" aria-labelledby="human-maps-h">
+    <div class="section-inner">
+      <span class="label reveal">Human Maps</span>
+      <h2 class="section-title reveal" id="human-maps-h">Three ways of looking at being a person.</h2>
+      <p class="sub reveal">Not lessons. Lanterns. Each map is a different way of noticing what people do to stay close — and what they do when closeness gets hard.</p>
+      <div class="maps-tabs" role="tablist" aria-label="Human Maps">
+        <button class="maps-tab" id="maps-tab-relational" role="tab" aria-selected="true" aria-controls="maps-panel-relational" data-maps-tab="relational">Relational Map</button>
+        <button class="maps-tab" id="maps-tab-nervous" role="tab" aria-selected="false" aria-controls="maps-panel-nervous" data-maps-tab="nervous" tabindex="-1">Nervous System Map</button>
+        <button class="maps-tab" id="maps-tab-returning" role="tab" aria-selected="false" aria-controls="maps-panel-returning" data-maps-tab="returning" tabindex="-1">Art of Returning</button>
+      </div>
+      <div class="maps-stage">
+        <div class="maps-panel" id="maps-panel-relational" role="tabpanel" aria-labelledby="maps-tab-relational" tabindex="0" data-maps-panel="relational">
+          <div class="maps-panel-copy">
+            <h3>How people get caught together.</h3>
+            <p>Two people reach for each other and miss. One pulls away, the other pursues. Both are protecting something. Neither can see it from inside.</p>
+            <p>A map of the small collisions: misreading, protecting, freezing, pursuing, pulling away &mdash; and the moments when someone turns back toward the other and tries again.</p>
+
+            <details class="maps-deeper">
+              <summary class="maps-deeper-toggle">
+                <span>Deeper understanding &amp; sources</span>
+                <span class="maps-deeper-arrow" aria-hidden="true">&#8595;</span>
+              </summary>
+              <div class="maps-deeper-body">
+                <span class="maps-evidence-tag">Qualified finding</span>
+                <p><strong>Observation vs. Interpretation:</strong> Under interpersonal strain, human beings frequently confuse an internal attribution (&ldquo;they don't care&rdquo;) with an observable event (&ldquo;they went quiet&rdquo;). Attributing negative motives often serves an observer's unstated need to maintain a sense of predictability and control (Lerner &amp; Simmons, 1966).</p>
+                <div class="maps-ethical-boundary">
+                  <strong>Critical Ethical Boundary:</strong> Models of mutual conflict and joint repair apply to consensual misunderstandings. They are <em>not</em> appropriate for situations involving coercive control, abuse, threats, or severe power imbalances. An injured person is never responsible for repairing a coercive dynamic; a firm boundary or separation is a valid, courageous outcome.
+                </div>
+                <div class="maps-art-bridge">
+                  <strong>Art Bridge:</strong> A poem about misreading distance, and <em>STARMILK DNA</em> &mdash; remembering that no one is seen whole from the outside.
+                </div>
+                <div class="maps-citation-ref">
+                  Source: Lerner &amp; Simmons (1966), <em>Journal of Personality and Social Psychology</em>; SAMHSA Trauma-Informed Principles (2014). <a href="https://pubmed.ncbi.nlm.nih.gov/5969146/" target="_blank" rel="noopener noreferrer">View research citation &#8599;</a>
+                </div>
+              </div>
+            </details>
+          </div>
+          <div class="maps-figure maps-figure--relational" aria-hidden="true">
+            <span class="maps-node maps-node--a">One reaches</span>
+            <span class="maps-node maps-node--b">One withdraws</span>
+            <span class="maps-node maps-node--c">Both protect</span>
+            <span class="maps-node maps-node--d">Misreading grows</span>
+            <span class="maps-node maps-node--e">Someone turns back</span>
+            <span class="maps-path maps-path--1"></span>
+            <span class="maps-path maps-path--2"></span>
+            <span class="maps-path maps-path--3"></span>
+            <span class="maps-path maps-path--4"></span>
+          </div>
+        </div>
+        <div class="maps-panel maps-panel--hidden" id="maps-panel-nervous" role="tabpanel" aria-labelledby="maps-tab-nervous" tabindex="0" hidden data-maps-panel="nervous">
+          <div class="maps-panel-copy">
+            <h3>How a body reads the room before words arrive.</h3>
+            <p>Long before a thought forms, the body has already answered: is this moment welcome, or is it too much? Noticing that answer is a skill, not a verdict.</p>
+            <p>A gentle map of what a body does: speeds up, goes quiet, braces, softens, settles. None of these states is a flaw. Each one is the body trying to take care of you.</p>
+
+            <details class="maps-deeper">
+              <summary class="maps-deeper-toggle">
+                <span>Deeper understanding &amp; sources</span>
+                <span class="maps-deeper-arrow" aria-hidden="true">&#8595;</span>
+              </summary>
+              <div class="maps-deeper-body">
+                <span class="maps-evidence-tag">Theoretical model &middot; Somatic research</span>
+                <p><strong>Physiological Survival States:</strong> Autonomic responses (hyperarousal, vigilance, or shut-down) are innate biological strategies for coping with perceived uncertainty or threat. Outward calm does not always reflect the internal effort required to stay present (VA National Center for PTSD).</p>
+                <div class="maps-ethical-boundary">
+                  <strong>Scientific Distinction:</strong> While Stephen Porges's Polyvagal framework provides an influential visual vocabulary for autonomic safety and connection, its specific dual-vagal neuroanatomical claims remain subject to debate in physiology. We honor it as a reflective map for self-awareness rather than a diagnostic medical verdict.
+                </div>
+                <div class="maps-art-bridge">
+                  <strong>Rhythmic Regulation:</strong> As noted by Bessel van der Kolk (<em>The Body Keeps the Score</em>), rhythm, pulse, and music speak to lower brainstem circuits before cognitive reasoning can intervene. STARMILK Radio offers steady acoustic grounding when words are overwhelming.
+                </div>
+                <div class="maps-citation-ref">
+                  Sources: VA National Center for PTSD (2024); Van der Kolk (2014); SAMHSA (2014). <a href="https://www.ptsd.va.gov/understand/what/ptsd_basics.asp" target="_blank" rel="noopener noreferrer">Learn more about stress responses &#8599;</a>
+                </div>
+              </div>
+            </details>
+          </div>
+          <div class="maps-figure maps-figure--nervous" aria-hidden="true">
+            <span class="maps-node maps-node--a">Speeding up</span>
+            <span class="maps-node maps-node--b">Going quiet</span>
+            <span class="maps-node maps-node--c">Bracing</span>
+            <span class="maps-node maps-node--d">Softening</span>
+            <span class="maps-node maps-node--e">Settling</span>
+            <span class="maps-path maps-path--1"></span>
+            <span class="maps-path maps-path--2"></span>
+            <span class="maps-path maps-path--3"></span>
+            <span class="maps-path maps-path--4"></span>
+          </div>
+        </div>
+        <div class="maps-panel maps-panel--hidden" id="maps-panel-returning" role="tabpanel" aria-labelledby="maps-tab-returning" tabindex="0" hidden data-maps-panel="returning">
+          <div class="maps-panel-copy">
+            <h3>What happens after a rupture.</h3>
+            <p>Every close relationship breaks somewhere. The question is not whether it breaks, but what happens next &mdash; and whether anyone turns back around.</p>
+            <p>Small acts of return: staying a moment longer, naming what happened, staying curious about what you got wrong, keeping a boundary while keeping the door open. Explanation is a lantern, not a pardon. Repair is still repair even when it takes more than one try.</p>
+
+            <details class="maps-deeper">
+              <summary class="maps-deeper-toggle">
+                <span>Deeper understanding &amp; sources</span>
+                <span class="maps-deeper-arrow" aria-hidden="true">&#8595;</span>
+              </summary>
+              <div class="maps-deeper-body">
+                <span class="maps-evidence-tag">Established finding &middot; Trauma recovery</span>
+                <p><strong>Continuing Bonds &amp; Recovery Stages:</strong> Bereavement research demonstrates that grief does not proceed through five mandatory linear steps; maintaining continuing bonds through memory, music, and quiet ritual is a healthy human practice (VA PTSD Center; Doka &amp; Boss on disenfranchised grief).</p>
+                <div class="maps-ethical-boundary">
+                  <strong>Three Stages of Recovery:</strong> In <em>Trauma and Recovery</em>, Dr. Judith Herman outlines three progressive stages: establishing safety, remembrance and mourning, and reconnection. Reconnection cannot be rushed before safety is established. Returning does not demand reconciliation with harm; returning can mean returning to your own creative voice, movement, nature, or forging an entirely new path.
+                </div>
+                <div class="maps-art-bridge">
+                  <strong>Art Bridge:</strong> The River to Ocean journey and the Elijah Star tribute &mdash; honoring the enduring thread that outlives distance.
+                </div>
+                <div class="maps-citation-ref">
+                  Sources: Judith Herman (1992); VA National Center for PTSD (2024); CDC Social Connectedness (2024). <a href="https://www.ptsd.va.gov/understand/related/related_grief_reactions.asp" target="_blank" rel="noopener noreferrer">Explore bereavement research &#8599;</a>
+                </div>
+              </div>
+            </details>
+          </div>
+          <div class="maps-figure maps-figure--returning" aria-hidden="true">
+            <span class="maps-node maps-node--a">The rupture</span>
+            <span class="maps-node maps-node--b">The pause</span>
+            <span class="maps-node maps-node--c">Naming it</span>
+            <span class="maps-node maps-node--d">Curiosity</span>
+            <span class="maps-node maps-node--e">The return</span>
+            <span class="maps-path maps-path--1"></span>
+            <span class="maps-path maps-path--2"></span>
+            <span class="maps-path maps-path--3"></span>
+            <span class="maps-path maps-path--4"></span>
+          </div>
+        </div>
+      </div>
+      <p class="maps-footnote reveal">These maps hold curiosity, not verdicts. Understanding why someone moved the way they moved never has to mean the movement was okay.</p>
+      <blockquote class="maps-ocean-thought reveal">
+        <p>We keep judging the fish by the tree, then wondering why the world knows so much about climbing and so little about the ocean. Sometimes the person who never completely learned how to fit into the finished world is also the person still capable of seeing that it was never finished.</p>
+      </blockquote>
+    </div>
+  </section>
+  <!-- ══════════ OPEN AIR — people under a large sky ══════════ -->
+  <section id="open-air" class="open-air" aria-labelledby="open-air-h">
+    <div class="paint-wash" aria-hidden="true"></div>
+    <div class="open-air-sky" aria-hidden="true">
+      <span class="open-air-star open-air-star--a"></span>
+      <span class="open-air-star open-air-star--b"></span>
+      <span class="open-air-star open-air-star--c"></span>
+      <span class="open-air-star open-air-star--d"></span>
+      <span class="open-air-star open-air-star--e"></span>
+    </div>
+    <div class="open-air-ground" aria-hidden="true">
+      <div class="open-air-figures">
+        <span class="open-air-figure open-air-figure--skater"></span>
+        <span class="open-air-figure open-air-figure--pair"></span>
+        <span class="open-air-figure open-air-figure--still"></span>
+        <span class="open-air-figure open-air-figure--walker"></span>
+        <span class="open-air-figure open-air-figure--pair open-air-figure--far"></span>
+      </div>
+    </div>
+    <p class="open-air-copy">
+      <span class="open-air-kicker" id="open-air-h">Open air</span>
+      Out here the sky is larger than any one story.
+      People pass through it together — skating, talking, standing still —
+      and the evening holds all of them the same way.
+    </p>
+    <p class="open-air-teaching" aria-hidden="true">
+      You can put something down for a moment. The sky will remember it for you.
+    </p>
+  </section>
+
+  <!-- ═══ THE VISION — cinematic video + art ═══════════════════════ -->
+  <section id="the-vision" class="vision-section" data-mood-section="going-round" aria-labelledby="vision-h">
+    <div class="vision-bg" aria-hidden="true"></div>
+    <div class="section-inner">
+      <span class="label reveal">Living Mythology</span>
+      <h2 class="section-title reveal" id="vision-h">The Vision</h2>
+
+      <!-- Star wizard art -->
+      <div class="vision-art reveal">
+        <img src="star-wizard.webp" alt="STARMILK Star Wizard — a celestial being draped in starry robes, dripping golden light" class="vision-wizard" width="1344" height="768" loading="lazy" decoding="async" />
+      </div>
+
+      <!-- STARMILK vision video -->
+      <div class="vision-video reveal">
+        <video class="vision-player" loop muted playsinline preload="none" poster="star-wizard.webp" data-starmilk-src="starmilk-vision.mp4">
+        </video>
+        <div class="vision-video-vignette" aria-hidden="true"></div>
+      </div>
+
+      <blockquote class="vision-quote reveal">
+        "Where quantum physics meets the old ache and decides to dance."
+      </blockquote>
+    </div>
+  </section>
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">↓</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">THE FILM</span>
+    </div>
+  </div>
+
+  <!-- ═══ INSIDE OUT VIDEO ══════════════════════════════════════════ -->
+  <section id="inside-out" data-mood-section="going-round" aria-labelledby="inside-out-h">
+    <div class="section-inner">
+      <span class="label reveal">Visual Scripture</span>
+      <h2 class="section-title reveal" id="inside-out-h">Inside Out</h2>
+      <p class="video-sub reveal">A STARMILK Film</p>
+
+      <div class="video-showcase reveal" id="yt-facade">
+        <button type="button" class="yt-facade-btn" aria-label="Play STARMILK — Inside Out video" data-yt-id="Xu6kcAi5-9o">
+          <img src="https://i.ytimg.com/vi/Xu6kcAi5-9o/hqdefault.jpg" alt="STARMILK — Inside Out video thumbnail" loading="lazy" decoding="async" width="800" height="450" />
+          <svg class="yt-play-icon" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.26 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="red"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">〰</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">THE RIVER</span>
+    </div>
+  </div>
+
+  <!-- ═══ RIVER ════════════════════════════════════════════════ -->
+  <section id="river" data-mood-section="thawing" aria-labelledby="river-h">
+    <div class="river-sticky">
+      <canvas id="river-canvas" aria-hidden="true"></canvas>
+      <div class="river-overlay" aria-hidden="true"></div>
+      <div class="river-copy">
+        <span class="label">Journey</span>
+        <h2 id="river-h" class="section-title river-title">The River to Ocean</h2>
+        <p class="river-caption">Scroll the current from springwater indigo into luminous open sea.</p>
+      </div>
+
+      <div class="tributary left pool" data-progress="0.12">Rivers Pull</div>
+      <div class="tributary right rapid" data-progress="0.24">Mouth of the River</div>
+      <div class="tributary left rapid" data-progress="0.38">TRIBE STAR MILK</div>
+      <div class="tributary right pool" data-progress="0.52">The Trembling Becomes the Truth</div>
+      <div class="tributary left rapid" data-progress="0.66">Shifting</div>
+      <div class="tributary right pool" data-progress="0.8">HONEY IN THE WOUND</div>
+
+      <div class="river-leaf" data-speed="0.21" data-x="20">River to ocean, I open wide</div>
+      <div class="river-leaf" data-speed="0.18" data-x="58">The wound will make you wise</div>
+      <div class="river-leaf" data-speed="0.23" data-x="40">Born from the trembling</div>
+
+      
+    </div>
+  </section>
+<p class="river-poem-link"><a href="#the-poem">The poem that brought the music back ↓</a></p>
+
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">◇</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">THE HONEY DRIP</span>
+    </div>
+  </div>
+
+  <!-- ═══ LYRICS ═══════════════════════════════════════════════ -->
+  <section id="the-poem" data-temperature="tender" aria-labelledby="the-poem-h">
+  <div class="poem-shell">
+    <div class="poem-text">
+      <span class="label">Why the river</span>
+      <h2 id="the-poem-h" class="poem-title">Fear</h2>
+      <p class="poem-credit">Khalil Gibran</p>
+      <blockquote class="poem-quote">
+        <p>It is said that before entering the sea a river trembles with fear. She looks back at the path she has traveled, from the peaks of the mountains, the long winding road crossing forests and villages.</p>
+        <p>And in front of her, she sees an ocean so vast, that to enter there seems nothing more than to disappear forever.</p>
+        <p>But there is no other way. The river can not go back. Nobody can go back. To go back is impossible in existence.</p>
+        <p>The river needs to take the risk of entering the ocean because only then will fear disappear, because that&rsquo;s where the river will know it&rsquo;s not about disappearing into the ocean, but of becoming the ocean.</p>
+      </blockquote>
+      <p class="poem-note">This poem is what inspired me to make music again &mdash; 9/11/2025, nine years after Elijah died.</p>
+      <div class="poem-companions">
+        <span class="poem-companions-kicker">Companion lanterns</span>
+        <div class="poem-companion-grid">
+          <blockquote class="poem-companion-card">
+            <p>&ldquo;Wanderer, there is no path &mdash; the path is made by walking.&rdquo;</p>
+            <cite>&mdash; Antonio Machado, <em>Campos de Castilla</em></cite>
+          </blockquote>
+          <blockquote class="poem-companion-card">
+            <p>&ldquo;Just like moons and like suns, with the certainty of tides &hellip; still I&rsquo;ll rise.&rdquo;</p>
+            <cite>&mdash; Maya Angelou, <em>And Still I Rise</em></cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+    <figure class="poem-scene">
+      <picture>
+        <source type="image/avif" srcset="evening-plaza-900.avif 900w, evening-plaza-1600.avif 1600w" sizes="(max-width: 820px) 92vw, 42vw" />
+        <source type="image/webp" srcset="evening-plaza-900.webp 900w, evening-plaza-1600.webp 1600w" sizes="(max-width: 820px) 92vw, 42vw" />
+        <img src="evening-plaza-1600.jpg" srcset="evening-plaza-900.jpg 900w, evening-plaza-1600.jpg 1600w" sizes="(max-width: 820px) 92vw, 42vw" width="1600" height="2263" alt="An evening plaza under a deep night sky. People skate and stand together, lamplight pooled on the ground, a small star rolling through the middle of everyone." loading="lazy" decoding="async" />
+      </picture>
+    </figure>
+  </div>
+  <div class="plaza-strip" aria-hidden="true">
+    <span class="plaza-figure"></span><span class="plaza-figure"></span><span class="plaza-figure"></span><span class="plaza-figure"></span><span class="plaza-figure"></span><span class="plaza-figure"></span><span class="plaza-figure"></span>
+  </div>
+</section>
+<section id="lyrics" data-temperature="tender" aria-labelledby="lyrics-h">
+    <p class="quiet-teaching quiet-teaching--offset" aria-hidden="true">The river does not keep score.</p>
+<div class="lyrics-shell">
+      <div class="lyrics-head">
+        <span class="label">Immersive Lyrics</span>
+        <h2 id="lyrics-h" class="section-title">Honey Drip Lyric River</h2>
+        <p class="lyrics-intro">Move through wound, thaw, bloom, and tide. Choose a song or let the stream carry you.</p>
+      </div>
+      <div class="lyrics-layout">
+        <aside class="lyrics-songs" aria-label="Song selection" data-lyrics-songs></aside>
+        <div class="lyrics-stage">
+          <p class="honey-line is-dripping" data-lyric-line></p>
+          <p class="lyric-subline" data-lyric-subline></p>
+          <div class="lyrics-controls">
+            <button type="button" data-lyrics-play aria-pressed="true">Pause Flow</button>
+            <button type="button" data-lyrics-next>Drip Next Line</button>
+            <span class="lyrics-count" data-lyric-count>1 / 1</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">✿</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">THE ORCHARD</span>
+    </div>
+  </div>
+
+  <!-- ═══ ORCHARD ════════════════════════════════════════════════ -->
+  <section id="orchard" data-mood-section="alive" aria-labelledby="orchard-h">
+    <div class="section-inner">
+      <span class="label reveal">Living Catalog</span>
+      <h2 class="section-title reveal" id="orchard-h">The Orchard</h2>
+      <p class="sub reveal">A breathing grove where each fruit is a song. Tap or click fruit to drop it, split it open, and listen.</p>
+
+      <div class="orchard-shell reveal">
+        <canvas id="orchard-canvas" aria-label="Interactive orchard of songs"></canvas>
+        <div id="orchard-fruit-info" class="orchard-fruit-info" hidden></div>
+        <p class="orchard-hint">Trees grow as you linger. Return visitors awaken a fuller orchard immediately.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">◎</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">THE HEALING SANCTUARY</span>
+    </div>
+  </div>
+
+  <!-- ═══ GAMES ══════════════════════════════════════════════════ -->
+  <section id="games" data-mood-section="thawing" aria-labelledby="games-h">
+    <div class="section-inner">
+      <span class="label reveal">Interactive Healing &amp; Play</span>
+      <h2 class="section-title reveal" id="games-h">The Somatic &amp; Musical Sanctuary</h2>
+      <p class="sub reveal">Four gentle instruments for nervous-system grounding, breath pacing, visuospatial flow, and musical discovery — no timers, no punishment, only flow.</p><div class="breath-sanctuary reveal" id="breath-sanctuary" role="region" aria-label="River Breath and Singing Bowl Pacer"><div class="breath-visual"><div class="breath-orb" id="breath-orb" data-phase="idle" role="button" tabindex="0" aria-label="Toggle River Breath Pacer"><span class="breath-phase-label" id="breath-phase-label">Tap to Breathe</span><span class="breath-timer" id="breath-timer">4 · 7 · 8</span></div></div><div class="breath-info"><span class="mission-kicker">00 — Somatic Grounding Instrument</span><h3>River Breath &amp; Singing Bowl</h3><p id="breath-desc">Rhythmic exhales and warm harmonic tones signal safety to the vagus nerve before words arrive. Breathe with the golden tide alongside STARMILK Radio or on its own.</p><div class="breath-controls"><button type="button" class="btn" id="breath-toggle-btn" aria-pressed="false">Begin Breath Flow</button><button type="button" class="btn btn-secondary" id="breath-mode-btn" data-mode="478">Pace: 4-7-8 Settle</button><button type="button" class="btn btn-secondary" id="breath-chime-btn">Ring Singing Bowl (432 Hz)</button></div></div></div>
+
+      <div class="game-grid">
+        <div class="game-shell game-card reveal">
+          <span class="game-index" aria-hidden="true">01 — Song &amp; Relic Pilgrimage</span>
+          <h3>The Living Maze</h3>
+          <p>Wander a candlelit constellation labyrinth at your own pace, gather hidden song fragments, and uncover somatic transmissions.</p>
+          <button class="btn" id="cosmic-maze-launch" data-cosmic-launch>Enter the Labyrinth</button>
+        </div>
+
+        <div class="game-shell game-card reveal">
+          <span class="game-index" aria-hidden="true">02 — Constellation Unbinding</span>
+          <h3>Harmonic Release</h3>
+          <p>Dissolve heavy constellations with pentatonic singing-bowl chimes to release 44 trauma-informed Field Notes and research findings.</p>
+          <button class="btn" id="brick-breaker-launch">Open Constellation Release</button>
+        </div>
+
+        <div class="game-shell game-card reveal">
+          <span class="game-index" aria-hidden="true">03 — Visuospatial Flow</span>
+          <h3>Starlight Flow (Zen Tetris)</h3>
+          <p>Inspired by clinical visuospatial flow research — arrange falling starlight shapes to a generative kalimba scale. When full, the river gently washes the bottom rows clear.</p>
+          <button class="btn" id="tetris-game-launch">Enter Starlight Flow</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">♡</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">THE OFFERING</span>
+    </div>
+  </div>
+
+  <!-- ═══ SUPPORT ════════════════════════════════════════════════ -->
+  <section id="support" data-mood-section="heavy" aria-labelledby="support-h">
+    <div class="section-inner">
+      <h2 class="section-title reveal" id="support-h">Support the STARMILK mission</h2>
+      <p class="sub reveal">You can support the STARMILK mission here if you would like.</p>
+
+      <div class="grid">
+
+        <!-- Buy Me a Coffee — gold accent -->
+        <a class="card card-gold reveal" href="https://buymeacoffee.com/pureplatinb" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1" stroke="#c9944a" stroke-width="2" stroke-linecap="round"/>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" stroke="#c9944a" stroke-width="2" stroke-linecap="round"/>
+              <path d="M6 1v3M10 1v3M14 1v3" stroke="#c9944a" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="card-plat">Buy Me a Coffee</span>
+          <h3>Buy Me a Coffee</h3>
+          <span class="card-arrow">Open Buy Me a Coffee &#8594;</span>
+        </a>
+
+        <!-- PayPal -->
+        <a class="card reveal" href="https://paypal.me/RaphaelJacobs" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="pplg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#003087"/>
+                  <stop offset="100%" stop-color="#009CDE"/>
+                </linearGradient>
+              </defs>
+              <path d="M7 4h8a4 4 0 0 1 4 4c0 2.5-1.5 4.5-4 5H9l-1 6H5L7 4z" fill="url(#pplg)"/>
+              <path d="M9 9h6a3 3 0 0 1 3 3c0 2-1.5 3.5-3.5 4H11l-.8 5H7.5L9 9z" fill="#009CDE" opacity=".8"/>
+            </svg>
+          </div>
+          <span class="card-plat">PayPal</span>
+          <h3>PayPal</h3>
+          <span class="card-arrow">Open PayPal &#8594;</span>
+        </a>
+
+        <!-- Venmo — teal accent -->
+        <a class="card card-teal reveal" href="https://www.venmo.com/u/STARMILKLABS" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect width="24" height="24" rx="6" fill="#3D95CE"/>
+              <path d="M17.5 4.5c.4.65.6 1.35.6 2.2 0 2.7-2.3 6.2-4.2 8.7H9.7L8 5.9l4.3-.4.75 5.9c.7-1.15 1.55-2.95 1.55-4.2 0-.7-.12-1.18-.32-1.55L17.5 4.5z" fill="#fff"/>
+            </svg>
+          </div>
+          <span class="card-plat">Venmo</span>
+          <h3>@STARMILKLABS</h3>
+          <span class="card-arrow">Open Venmo &#8594;</span>
+        </a>
+
+        <!-- SoundCloud Support -->
+        <a class="card reveal" href="https://on.soundcloud.com/FU4YTMfLTxsTTly2Ku" target="_blank" rel="noopener noreferrer">
+          <div class="card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 21.6C6.1 15.9 1 11.2 1 7.3 1 3.7 3.9 2 6 2c1.4 0 4.2.5 6 4.6C13.7 2.6 16.6 2 18 2c2.4 0 5 1.6 5 5.3 0 3.9-4.9 8.6-11 14.3z" fill="#FF5500" opacity=".85"/>
+            </svg>
+          </div>
+          <span class="card-plat">SoundCloud</span>
+          <h3>SoundCloud</h3>
+          <span class="card-arrow">Open SoundCloud &#8594;</span>
+        </a>
+
+      </div>
+
+      <div class="bandcamp-shell reveal" aria-label="Stream on SoundCloud">
+        <h3>Stream on SoundCloud</h3>
+        <p>Listen to STARMILK directly and support the music.</p>
+        <!-- SoundCloud embed removed: shows 'Verification Required' white box in iframe.
+             Replaced with direct link button below. -->
+        <p class="sc-catalog-note">Full catalog. Always free. Infinite shuffle.</p>
+        <a class="btn" href="https://soundcloud.com/star-milk-645735333" target="_blank" rel="noopener noreferrer">Open on SoundCloud</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">∗</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">SUPPORTER EXTRAS</span>
+    </div>
+  </div>
+
+  <!-- ═══ SUPPORTER EXTRAS / PATREON ═══════════════════════════ -->
+  <section id="vip" data-mood-section="tender" aria-labelledby="vip-h">
+    <div class="section-inner">
+      <span class="label reveal">Supporter Extras</span>
+      <h2 class="section-title reveal" id="vip-h">A little closer to the work</h2>
+      <p class="sub reveal">STARMILK belongs to everybody. If you would like to help fund what comes next, these are optional thank-you extras.</p>
+
+      <div class="vip-card reveal">
+        <h3>Tier 1 — Supporter Extras</h3>
+        <p class="vip-price">Pay what you want — suggested $5/month</p>
+        <ul class="vip-perks">
+          <li>5-minute personal conversation with me (chat form) — ask anything</li>
+          <li>Early access to new tracks before they go public</li>
+          <li>Behind-the-scenes studio sessions &amp; work-in-progress updates</li>
+          <li>Voting on selected upcoming projects</li>
+          <li>Supporter-only process notes and extras</li>
+        </ul>
+        <div class="vip-bonus">
+          ✦ Thank-you extra — supporters get a free month of Tier 2 when it launches.
+        </div>
+
+        <a class="btn-patreon" href="https://patreon.com/STARMILKLABZ" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="14" cy="8" r="5" fill="#9b8ab8"/>
+            <rect x="3" y="3" width="3" height="18" rx="1.5" fill="#9b8ab8"/>
+          </svg>
+          Support on Patreon
+        </a>
+      </div>
+
+      <div class="vip-tier2 reveal">
+        <h4>Tier 2 — The Orchard After Hours (Coming Soon)</h4>
+        <p>More process, unreleased archives, and experiments for people who want to support the work. It is extra material, not a more important kind of belonging.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="depth-marker" aria-hidden="true">
+    <span class="depth-marker-num">∞</span>
+    <div class="depth-marker-inner">
+      <span class="depth-marker-text">THE FINAL FREQUENCY</span>
+    </div>
+  </div>
+
+  <section id="connect" data-mood-section="tender" aria-labelledby="connect-h">
+    <div class="section-inner">
+      <span class="label reveal">Stay in the Signal</span>
+      <h2 class="section-title reveal" id="connect-h">Connect</h2>
+      <p class="sub reveal">Follow on social media for updates, new releases, and transmissions from the studio.</p>
+
+      <div class="social-row">
+
+        <!-- Instagram -->
+        <a class="soc-btn reveal" href="https://www.instagram.com/starmilk_labz?igsh=cTJpMWNpcXppbjgy" target="_blank" rel="noopener noreferrer" aria-label="STARMILK on Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5.5"/>
+            <circle cx="12" cy="12" r="4.2"/>
+            <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+          Instagram
+        </a>
+
+        <!-- TikTok -->
+        <a class="soc-btn reveal" href="https://www.tiktok.com/@starmilk1?_t=ZP-90xWzsjiLWQ&_r=1" target="_blank" rel="noopener noreferrer" aria-label="STARMILK on TikTok">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+          </svg>
+          TikTok
+        </a>
+
+        <!-- YouTube -->
+        <a class="soc-btn reveal" href="https://www.youtube.com/@STARMILK-s5u" target="_blank" rel="noopener noreferrer" aria-label="STARMILK on YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.92C18.88 4 12 4 12 4s-6.88 0-8.59.5A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.5C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+            <polygon points="9.75,15.02 15.5,12 9.75,8.98" fill="currentColor" stroke="none"/>
+          </svg>
+          YouTube
+        </a>
+
+      </div>
+<p class="quiet-teaching" aria-hidden="true">Thank you for staying long enough to get here.</p>
+    </div>
+  </section>
+
+
+
+  <!-- ═══ FOOTER ═════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-name">STARMILK</div>
+    <p class="footer-sub">Electronic Music &nbsp;&bull;&nbsp; Direct to Fans</p>
+    <p class="footer-copy"><button type="button" class="clearing-trigger" data-clearing-trigger>Enter the clearing</button></p>
+    <p class="footer-copy">&copy; 2026 STARMILK. All rights reserved.</p>
+  </footer>
+
+</div><!-- /wrap -->
+
+<div id="radio-floating" class="radio-floating collapsed" role="complementary" aria-label="STARMILK Radio">
+
+  <!-- ── Collapsed pill ── -->
+  <button type="button" id="radio-badge" class="radio-badge" aria-expanded="false" aria-controls="radio-panel">
+    <svg class="radio-badge-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="1.4"/>
+      <circle cx="10" cy="10" r="2.4" fill="currentColor"/>
+      <path d="M10 4V2M10 18v-2M4 10H2M18 10h-2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+    </svg>
+    <span class="radio-badge-label">STARMILK RADIO</span>
+    <span class="radio-live-dot" aria-hidden="true"></span>
+  </button>
+
+  <!-- ── Expanded panel ── -->
+  <div class="radio-panel" id="radio-panel" aria-live="polite">
+
+    <!-- Tab bar -->
+    <div class="radio-tabs">
+      <div class="radio-tab-group" role="tablist" aria-label="Radio views">
+        <button class="radio-tab active" data-radio-tab="radio" role="tab"
+                id="rtab-radio" aria-selected="true" aria-controls="radio-tab-radio">Radio</button>
+        <button class="radio-tab" data-radio-tab="favorites" role="tab"
+                id="rtab-favorites" aria-selected="false" aria-controls="radio-tab-favorites">
+          Favorites
+          <span class="radio-fav-badge" id="fav-count" hidden></span>
+        </button>
+      </div>
+      <div class="radio-header-actions">
+        <a href="visualizer.html" class="radio-visualizer-btn" id="radio-visualizer-link" title="Open Fullscreen Visualizer" aria-label="Open Fullscreen Visualizer">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/>
+            <circle cx="10" cy="10" r="3.2"/>
+            <path d="M7 7l6 6M13 7l-6 6" opacity="0.6"/>
+          </svg>
+          <span>Visualizer</span>
+        </a>
+        <button type="button" id="radio-close" class="radio-close-btn" aria-label="Close radio">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M5 5l10 10M15 5L5 15"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ── Radio panel ── -->
+    <div id="radio-tab-radio" class="radio-tab-pane active" data-radio-panel="radio"
+         role="tabpanel" aria-labelledby="rtab-radio">
+
+      <!-- Now playing -->
+      <div class="radio-now-row">
+        <div class="radio-track-art" id="radio-track-art" aria-hidden="true"></div>
+        <div class="radio-now-info">
+          <span class="radio-now-label">Now Playing <span class="radio-eq" id="radio-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+          <p id="radio-track-name" class="radio-track-title">Awaiting signal…</p>
+        </div>
+        <button type="button" id="radio-like" class="radio-like-btn" aria-label="Add to favorites" aria-pressed="false"></button>
+      </div>
+
+      <p id="radio-poem" class="radio-poem"></p>
+      <p id="radio-status" class="radio-status" data-state="idle" aria-live="polite">Select a track to begin.</p><div class="radio-progress-wrap" id="radio-progress-wrap" role="progressbar" aria-label="Track progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="radio-progress-bar" id="radio-progress-bar"></div></div><div class="radio-time-row"><span id="radio-time-cur">0:00</span><span id="radio-time-dur">--:--</span></div>
+      <p id="radio-fallback" class="radio-fallback" hidden aria-live="polite">
+        SoundCloud playback is unavailable in this browser. <a id="radio-fallback-link" href="https://soundcloud.com/star-milk-645735333" target="_blank" rel="noopener noreferrer">Listen on SoundCloud</a>
+      </p>
+      <div id="radio-embed-shell" aria-hidden="true"></div>
+
+      <!-- Transport -->
+      <div class="radio-transport">
+        <button type="button" id="radio-shuffle" class="radio-ctrl"   aria-label="Shuffle" aria-pressed="false"></button>
+        <button type="button" id="radio-prev"    class="radio-ctrl"   aria-label="Previous track"></button>
+        <button type="button" id="radio-play"    class="radio-ctrl radio-ctrl-play" aria-label="Play" aria-pressed="false"></button>
+        <button type="button" id="radio-next"    class="radio-ctrl"   aria-label="Next track"></button>
+        <button type="button" id="radio-share"   class="radio-ctrl radio-ctrl-share" aria-label="Share track"></button><div class="radio-vol-group" id="radio-vol-group"><button type="button" id="radio-vol" class="radio-ctrl" aria-label="Volume and mute"></button><div class="radio-vol-popover" id="radio-vol-popover"><input type="range" id="radio-volume" class="radio-vol-slider" min="0" max="100" value="85" aria-label="Adjust volume"></div></div>
+      </div>
+
+      <!-- Search -->
+      <div class="radio-search-row">
+        <svg viewBox="0 0 18 18" fill="none" class="radio-search-icon" aria-hidden="true">
+          <circle cx="7.5" cy="7.5" r="5" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M12 12l3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <input type="search" id="radio-search" class="radio-search" placeholder="Search the catalog…" aria-label="Search tracks">
+      </div>
+      <p id="radio-count" class="radio-count"></p>
+      <div id="radio-queue" class="radio-queue" role="listbox" aria-label="Track list"></div>
+    </div>
+
+    <!-- ── Favorites panel ── -->
+    <div id="radio-tab-favorites" class="radio-tab-pane" data-radio-panel="favorites"
+         role="tabpanel" aria-labelledby="rtab-favorites" hidden>
+      <div id="radio-fav-empty" class="radio-fav-empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+        <p>Tap the heart while a track plays<br>to save it here.</p>
+      </div>
+      <div id="radio-fav-queue" class="radio-queue" role="listbox" aria-label="Favorites"></div>
+    </div>
+
+  </div>
+</div>
+
+<div id="mood-ring-overlay" class="mood-ring-overlay" aria-hidden="true"></div>
+
+<div id="the-clearing" class="clearing-overlay" role="dialog" aria-modal="true" aria-labelledby="clearing-poem" aria-hidden="true">
+  <p id="clearing-poem" class="clearing-poem">You found the clearing.
+Most people never stop long enough.
+Here, nothing is asked of you.
+Stay as long as you like.</p>
+  <button type="button" id="clearing-return" class="clearing-return">return</button>
+</div>
+
+<div id="brick-breaker-overlay" class="bb-overlay" aria-hidden="true">
+  <div class="bb-panel" role="dialog" aria-modal="true" aria-labelledby="bb-title">
+    <div class="bb-head">
+      <h3 id="bb-title">Constellation Release · Somatic Field Notes</h3>
+      <button class="bb-close" id="brick-breaker-close">Close</button>
+    </div>
+    <div class="bb-canvas-wrap">
+      <canvas id="brick-breaker-canvas" width="960" height="540"></canvas>
+    </div>
+    <div class="bb-ui">
+      <div class="bb-stats-row">
+        <div id="brick-breaker-stats">Score: 0 • Lives: 3 • Level: 1</div>
+        <a href="https://buymeacoffee.com/pureplatinb" target="_blank" rel="noopener noreferrer" class="bb-donate-btn" title="Donate to unlock power-ups early">
+          ✦ Support the Sanctuary
+        </a>
+      </div>
+      <details class="bb-assist">
+        <summary>Assist & Controls</summary>
+        <div class="bb-powers" id="brick-breaker-powerups"></div>
+        <p>Controls: ←/→ or A/D, swipe/touch to move paddle, Space to launch ball.</p>
+        <div class="bb-mobile" id="brick-breaker-mobile-controls">
+          <button data-dir="left">◀ Left</button>
+          <button data-dir="right">Right ▶</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ TETRIS OVERLAY ═══ -->
+<div id="tetris-overlay" class="tetris-overlay" aria-hidden="true">
+  <div class="bb-panel" role="dialog" aria-modal="true" aria-labelledby="tetris-title">
+    <div class="bb-head">
+      <h3 id="tetris-title">Starlight Flow · Endless Visuospatial Grounding</h3>
+      <button class="bb-close" id="tetris-close">Close</button>
+    </div>
+    <div class="bb-canvas-wrap tetris-canvas-wrap">
+      <canvas id="tetris-canvas" width="480" height="640"></canvas>
+    </div>
+    <div class="bb-ui">
+      <div id="tetris-stats">Score: 0 • Level: 1 • Lines: 0</div>
+      <p class="tetris-controls-note">Endless River Mode: when blocks reach the top, the river gently washes the lower rows clear. Controls: ←/→ move, ↑ rotate, ↓ soft drop, Space drop, C hold, P pause</p>
+    </div>
+  </div>
+</div>
+
+<script src="mood-ring.js" defer></script>
+<script src="human-maps.js" defer></script>
+<script src="the-clearing.js" defer></script>
+<script src="orchard.js" defer></script>
+<script src="the-river.js" defer></script>
+<script src="honey-drip.js" defer></script>
+<script src="starmilk-radio.js?v=radio-smooth-20261113b" defer></script>
+<script src="starmilk-ui.js?v=choreography-20261113a" defer></script>
+<script src="starmilk-tapestry.js?v=tapestry-transition-20261023a" defer></script>
+<script src="starmilk-conductor.js" defer></script>
+
+<script>
+(function () {
+  'use strict';
+
+  /* WebGL Starfield & Dripping Gold Stars active */
+
+  const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const isMobile = window.innerWidth < 768 || /Mobi|Android/i.test(navigator.userAgent);
+
+  /* ═══════════════════════════════════════════════════════════════
+     WebGL COSMIC BACKGROUND — Van Gogh domain-warped nebula shader
+     ═══════════════════════════════════════════════════════════════ */
+
+  const starfield = document.getElementById('starfield');
+  let gl = null, useWebGL = false;
+
+  if (!REDUCED) {
+    try {
+      gl = starfield.getContext('webgl') ||
+           starfield.getContext('experimental-webgl');
+      if (gl) useWebGL = true;
+    } catch (e) { /* fallback to 2D */ }
+  }
+
+  /* ── WebGL path ── */
+  if (useWebGL) {
+
+    // Render at lower resolution for performance, stretch with CSS
+    const SCALE = isMobile ? 0.32 : 0.55;
+
+    function resizeGL() {
+      const W = Math.ceil(window.innerWidth  * SCALE);
+      const H = Math.ceil(window.innerHeight * SCALE);
+      starfield.width  = W;
+      starfield.height = H;
+      starfield.style.width  = window.innerWidth  + 'px';
+      starfield.style.height = window.innerHeight + 'px';
+      gl.viewport(0, 0, W, H);
+    }
+
+    // ── Vertex shader (trivial fullscreen quad)
+    const VERT = `attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}`;
+
+    // ── Fragment shader: Van Gogh domain-warped FBM, brand palette
+    // Colors flow: void → midnight blue → cosmic teal → deep purple → vivid purple → molten gold → bright gold
+    const FRAG = `precision mediump float;
+uniform float T;
+uniform vec2 R;
+
+// Gradient noise helpers
+vec2 h2(vec2 p){
+  p=vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3)));
+  return -1.+2.*fract(sin(p)*43758.5453);
+}
+float gn(vec2 p){
+  vec2 i=floor(p),f=fract(p),u=f*f*(3.-2.*f);
+  return mix(
+    mix(dot(h2(i),f),        dot(h2(i+vec2(1,0)),f-vec2(1,0)),u.x),
+    mix(dot(h2(i+vec2(0,1)),f-vec2(0,1)),dot(h2(i+vec2(1,1)),f-vec2(1,1)),u.x),
+    u.y);
+}
+
+// Fractional Brownian Motion — 4 octaves (mobile-friendly)
+float fbm(vec2 p){
+  float v=0.,a=.5;
+  v+=a*gn(p);p=p*2.09+vec2(1.3,.71);a*=.5;
+  v+=a*gn(p);p=p*2.11+vec2(0.8,1.3);a*=.5;
+  v+=a*gn(p);p=p*2.07+vec2(1.7,0.5);a*=.5;
+  v+=a*gn(p);
+  return v;
+}
+
+void main(){
+  vec2 uv=gl_FragCoord.xy/R;
+  // Aspect-corrected, centered, scaled coords
+  vec2 st=(uv-.5)*vec2(R.x/R.y,1.)*3.2;
+
+  float t=T*.042; // slow cosmic drift
+
+  // ── Domain warping (Van Gogh swirl technique by Inigo Quilez)
+  // First warp pass
+  vec2 q=vec2(
+    fbm(st + vec2(0.0, 0.0) + t),
+    fbm(st + vec2(5.2, 1.3) + t*.75)
+  );
+  // Second warp pass — creates the deep swirling vortex
+  vec2 r=vec2(
+    fbm(st + 3.8*q + vec2(1.7,9.2) + t*.14),
+    fbm(st + 3.8*q + vec2(8.3,2.8) + t*.11)
+  );
+  // Final value
+  float f=fbm(st + 4.2*r + t*.07)*.5+.5;
+
+  // ── Earthy matte palette (Starry Night meets nature)
+  // c0 deep midnight #0b0e1a
+  // c1 dusky indigo  #1a2040  (muted night blue)
+  // c2 earthy teal   #2a4a40  (forest teal)
+  // c3 muted purple  #3d3058  (soft plum)
+  // c4 warm violet   #6b5b8a  (lavender dusk)
+  // c5 matte gold    #c9944a  (autumn amber)
+  // c6 soft gold     #dbb87a  (warm wheat)
+  vec3 c0=vec3(.043,.055,.102);
+  vec3 c1=vec3(.082,.095,.20);
+  vec3 c2=vec3(.12,.20,.19);
+  vec3 c3=vec3(.22,.17,.32);
+  vec3 c4=vec3(.38,.32,.50);
+  vec3 c5=vec3(.72,.52,.26);
+  vec3 c6=vec3(.80,.67,.42);
+
+  vec3 col=c0;
+  col=mix(col,c1,smoothstep(.04,.26,f));
+  col=mix(col,c2,smoothstep(.22,.42,f));
+  col=mix(col,c3,smoothstep(.36,.56,f));
+  col=mix(col,c4,smoothstep(.52,.71,f));
+  col=mix(col,c5,smoothstep(.68,.86,f));
+  col=mix(col,c6,smoothstep(.83,.97,f));
+
+  // ── Radial vignette — dark at edges, bright in center
+  float vig=1.-smoothstep(.35,1.25,length(uv-.5)*1.7);
+  col*=mix(.12,1.,vig);
+
+  // ── Subtle brightness curve (keep it dark for readability)
+  col=pow(max(col,vec3(0.)),vec3(1.15))*.80;
+
+  gl_FragColor=vec4(col,1.);
+}`;
+
+    function makeShader(type, src) {
+      const s = gl.createShader(type);
+      gl.shaderSource(s, src);
+      gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+        console.warn('Shader compile error:', gl.getShaderInfoLog(s));
+        return null;
+      }
+      return s;
+    }
+
+    const vs = makeShader(gl.VERTEX_SHADER, VERT);
+    const fs = makeShader(gl.FRAGMENT_SHADER, FRAG);
+
+    if (!vs || !fs) {
+      useWebGL = false; // drop to 2D fallback
+    } else {
+      const prog = gl.createProgram();
+      gl.attachShader(prog, vs);
+      gl.attachShader(prog, fs);
+      gl.linkProgram(prog);
+
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+        useWebGL = false;
+      } else {
+        // Fullscreen quad geometry
+        const buf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(gl.ARRAY_BUFFER,
+          new Float32Array([-1,-1, 1,-1, -1,1, 1,1]),
+          gl.STATIC_DRAW);
+
+        gl.useProgram(prog);
+        const aLoc = gl.getAttribLocation(prog, 'a');
+        const tLoc = gl.getUniformLocation(prog, 'T');
+        const rLoc = gl.getUniformLocation(prog, 'R');
+
+        gl.enableVertexAttribArray(aLoc);
+        gl.vertexAttribPointer(aLoc, 2, gl.FLOAT, false, 0, 0);
+
+        resizeGL();
+        window.addEventListener('resize', resizeGL);
+
+        let glStart = null;
+        let lastGLFrame = 0;
+        // Cap framerate: 24fps mobile / 40fps desktop (background doesn't need 60)
+        const GL_INTERVAL = 1000 / (isMobile ? 22 : 38);
+
+        function renderGL(ts) {
+          if (!glStart) glStart = ts;
+          if (ts - lastGLFrame >= GL_INTERVAL) {
+            lastGLFrame = ts;
+            gl.uniform1f(tLoc, (ts - glStart) * 0.001);
+            gl.uniform2f(rLoc, starfield.width, starfield.height);
+            gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+          }
+          requestAnimationFrame(renderGL);
+        }
+
+        if (REDUCED) {
+          gl.uniform1f(tLoc, 0);
+          gl.uniform2f(rLoc, starfield.width, starfield.height);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        } else {
+          requestAnimationFrame(renderGL);
+        }
+      }
+    }
+  }
+
+  /* ═══════════════════════════════════════════════════════════════
+     2D PARTICLE LAYER — stars (lavender + gold) with gold drips
+     Runs on a separate canvas layered above WebGL,
+     or falls back to #starfield if WebGL unavailable.
+     ═══════════════════════════════════════════════════════════════ */
+
+  let pc, ctx;
+
+  if (useWebGL) {
+    // Create particle canvas between WebGL bg and content
+    pc = document.createElement('canvas');
+    pc.setAttribute('aria-hidden', 'true');
+    pc.style.cssText = 'position:fixed;inset:0;z-index:1;pointer-events:none;';
+    document.body.insertBefore(pc, document.querySelector('.wrap'));
+  } else {
+    // Fallback: use #starfield for everything
+    pc = starfield;
+    starfield.style.zIndex = '0';
+  }
+
+  ctx = pc.getContext('2d');
+
+  const TAU = Math.PI * 2;
+  function rnd(lo, hi) { return lo + Math.random() * (hi - lo); }
+
+  let W, H, stars, golds, nebulae2d;
+
+  /* ── Helper: draw a 4-pointed star shape ── */
+  function drawStar4(cx, cy, r, ctx2d) {
+    ctx2d.beginPath();
+    for (let i = 0; i < 8; i++) {
+      const angle = (i / 8) * TAU - TAU / 16;
+      const radius = i % 2 === 0 ? r : r * 0.38;
+      const x = cx + Math.cos(angle) * radius;
+      const y = cy + Math.sin(angle) * radius;
+      i === 0 ? ctx2d.moveTo(x, y) : ctx2d.lineTo(x, y);
+    }
+    ctx2d.closePath();
+  }
+
+  function buildParticles() {
+    W = pc.width  = window.innerWidth;
+    H = pc.height = window.innerHeight;
+
+    // Regular background stars — lavender / white
+    const starCount = isMobile ? 140 : 240;
+    stars = Array.from({ length: starCount }, () => ({
+      x:   rnd(0, W),
+      y:   rnd(0, H),
+      rad: rnd(0.28, 1.85),
+      a:   rnd(0.18, 0.95),
+      spd: rnd(0.0004, 0.001),
+      ph:  rnd(0, TAU),
+      dx:  rnd(-0.032, 0.032),
+      dy:  rnd(-0.012, 0.012),
+    }));
+
+    // Gold stars — larger, 4-pointed, with drip trails
+    const goldCount = isMobile ? 12 : 22;
+    golds = Array.from({ length: goldCount }, () => ({
+      x:         rnd(0, W),
+      y:         rnd(0, H * 0.85),
+      size:      rnd(2.2, 5.5),
+      a:         rnd(0.45, 0.9),
+      ph:        rnd(0, TAU),
+      spd:       rnd(0.0003, 0.0007),
+      dx:        rnd(-0.022, 0.022),
+      dy:        rnd(-0.012, 0.012),
+      // Drip state
+      dripLen:   0,
+      dripMax:   rnd(18, 55),
+      dripPhase: 'idle', // idle | growing | fading
+      nextDrip:  rnd(1500, 7000),
+      lastDrip:  0,
+    }));
+
+    // Subtle 2D nebula blobs (only used in non-WebGL fallback)
+    if (!useWebGL) {
+      nebulae2d = Array.from({ length: 7 }, () => ({
+        x:   rnd(W * .08, W * .92),
+        y:   rnd(H * .08, H * .92),
+        rx:  rnd(W * .12, W * .30),
+        ry:  rnd(H * .08, H * .22),
+        hue: rnd(210, 270),
+        sat: rnd(20, 40),
+        a:   rnd(0.02, 0.05),
+      }));
+    }
+  }
+
+  buildParticles();
+  window.addEventListener('resize', buildParticles);
+
+  function drawParticles(ts) {
+    ctx.clearRect(0, 0, W, H);
+
+    // ── 2D fallback nebulae (only when WebGL not available)
+    if (!useWebGL && nebulae2d) {
+      nebulae2d.forEach(n => {
+        const g = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, n.rx);
+        g.addColorStop(0, `hsla(${n.hue},${n.sat}%,48%,${n.a})`);
+        g.addColorStop(.55, `hsla(${n.hue+15},${n.sat-10}%,38%,${n.a * .4})`);
+        g.addColorStop(1, `hsla(${n.hue+35},50%,28%,0)`);
+        ctx.save();
+        ctx.scale(1, n.ry / n.rx);
+        ctx.beginPath();
+        ctx.arc(n.x, n.y * n.rx / n.ry, n.rx, 0, TAU);
+        ctx.fillStyle = g;
+        ctx.fill();
+        ctx.restore();
+      });
+    }
+
+    // ── Regular stars
+    stars.forEach(s => {
+      if (!REDUCED) {
+        s.x += s.dx; s.y += s.dy;
+        if (s.x < -2) s.x = W + 2;
+        if (s.x > W + 2) s.x = -2;
+        if (s.y < -2) s.y = H + 2;
+        if (s.y > H + 2) s.y = -2;
+      }
+      const tw = REDUCED ? s.a : s.a * (.5 + .5 * Math.sin(ts * s.spd + s.ph));
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.rad, 0, TAU);
+      ctx.fillStyle = `rgba(213,207,194,${tw})`;
+      ctx.fill();
+
+      // Subtle halo on brighter stars
+      if (s.rad > 1.35) {
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.rad * 2.9, 0, TAU);
+        ctx.fillStyle = `rgba(155,138,184,${tw * .11})`;
+        ctx.fill();
+      }
+    });
+
+    // ── Gold stars with drip trails
+    golds.forEach(g => {
+      if (!REDUCED) {
+        g.x += g.dx; g.y += g.dy;
+        if (g.x < -5) g.x = W + 5;
+        if (g.x > W + 5) g.x = -5;
+        if (g.y < -5) g.y = H + 5;
+        if (g.y > H + 5) g.y = -5;
+      }
+
+      const tw = REDUCED ? g.a : g.a * (.45 + .55 * Math.sin(ts * g.spd + g.ph));
+
+      // Outer glow halo
+      const halo = ctx.createRadialGradient(g.x, g.y, 0, g.x, g.y, g.size * 6);
+      halo.addColorStop(0, `rgba(201,148,74,${tw * 0.45})`);
+      halo.addColorStop(0.4, `rgba(219,184,122,${tw * 0.15})`);
+      halo.addColorStop(1, 'rgba(201,148,74,0)');
+      ctx.beginPath();
+      ctx.arc(g.x, g.y, g.size * 6, 0, TAU);
+      ctx.fillStyle = halo;
+      ctx.fill();
+
+      // 4-pointed star body
+      ctx.save();
+      ctx.translate(g.x, g.y);
+      drawStar4(0, 0, g.size, ctx);
+      ctx.fillStyle = `rgba(219,184,122,${tw})`;
+      ctx.fill();
+      ctx.restore();
+
+      // ── Drip trail animation
+      if (!REDUCED) {
+        if (g.dripPhase === 'idle') {
+          if (ts - g.lastDrip > g.nextDrip) {
+            g.dripPhase = 'growing';
+            g.dripLen = 0;
+          }
+        } else if (g.dripPhase === 'growing') {
+          g.dripLen += 0.55;
+          if (g.dripLen >= g.dripMax) g.dripPhase = 'fading';
+        } else { // fading
+          g.dripLen -= 0.7;
+          if (g.dripLen <= 0) {
+            g.dripPhase = 'idle';
+            g.dripLen = 0;
+            g.lastDrip = ts;
+            g.nextDrip = rnd(3000, 9000);
+          }
+        }
+
+        if (g.dripLen > 0) {
+          const dripGrad = ctx.createLinearGradient(g.x, g.y, g.x, g.y + g.dripLen);
+          dripGrad.addColorStop(0, `rgba(219,184,122,${tw * 0.9})`);
+          dripGrad.addColorStop(0.6, `rgba(201,148,74,${tw * 0.55})`);
+          dripGrad.addColorStop(1, 'rgba(201,148,74,0)');
+          ctx.beginPath();
+          ctx.moveTo(g.x, g.y + g.size * 0.8);
+          ctx.lineTo(g.x, g.y + g.dripLen);
+          ctx.strokeStyle = dripGrad;
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+
+          // Drip bead at the tip
+          if (g.dripLen > 8) {
+            const bead = Math.min(g.dripLen / g.dripMax, 1);
+            ctx.beginPath();
+            ctx.arc(g.x, g.y + g.dripLen, 1.8 * bead, 0, TAU);
+            ctx.fillStyle = `rgba(219,184,122,${tw * bead * 0.7})`;
+            ctx.fill();
+          }
+        }
+      }
+    });
+  }
+
+  if (REDUCED) {
+    drawParticles(0);
+  } else {
+    (function loop(ts) {
+      drawParticles(ts);
+      requestAnimationFrame(loop);
+    })(0);
+  }
+
+  /* ═══════════════════════════════════════════════════════════════
+     NAV — opacity on scroll
+     ═══════════════════════════════════════════════════════════════ */
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    if (false) nav.style.background = window.scrollY > 55
+      ? 'rgba(8,11,22,.95)'
+      : 'rgba(8,11,22,.82)';
+  }, { passive: true });
+
+  /* ═══════════════════════════════════════════════════════════════
+     PARALLAX — hero nebula follows scroll
+     ═══════════════════════════════════════════════════════════════ */
+  if (!REDUCED) {
+    const neb = document.querySelector('.nebula');
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          if (neb) neb.style.transform = `translateY(${window.scrollY * 0.2}px)`;
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }, { passive: true });
+  }
+
+
+  /* ═══════════════════════════════════════════════════════════════
+     SECTION PROGRESS — smooth section-level motion and atmosphere
+     ═══════════════════════════════════════════════════════════════ */
+  const sections = Array.from(document.querySelectorAll('main section, section[id]'))
+    .filter(sec => sec.id && sec.id !== 'hero');
+
+  function updateSectionProgress() {
+    const vh = window.innerHeight || 1;
+    sections.forEach((sec) => {
+      const r = sec.getBoundingClientRect();
+      const entry = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+      sec.style.setProperty('--section-progress', entry.toFixed(3));
+      sec.classList.toggle('in-view', entry > 0.03 && r.bottom > 0);
+    });
+  }
+
+  window.addEventListener('scroll', () => requestAnimationFrame(updateSectionProgress), { passive: true });
+  window.addEventListener('resize', updateSectionProgress, { passive: true });
+  updateSectionProgress();
+
+  /* ═══════════════════════════════════════════════════════════════
+     INTERSECTION OBSERVER — reveal on scroll
+     ═══════════════════════════════════════════════════════════════ */
+  if (!REDUCED) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const siblings = Array.from(
+            e.target.parentElement.querySelectorAll('.reveal')
+          );
+          e.target.style.transitionDelay = (siblings.indexOf(e.target) % 5) * 0.085 + 's';
+          e.target.classList.add('vis');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('vis'));
+  }
+
+})();
+</script>
+
+<script src="brick-breaker-game.js?v=healing-sanctuary-20261031a" defer></script>
+
+<!-- ═══ STARMILK COSMIC QUEST ════════════════════════════════════════════ -->
+<script src="cosmic-game.js?v=healing-sanctuary-20261031a" defer></script>
+
+<!-- ═══ COSMIC WORM ═════════════════════════════════════════════════════ -->
+<script src="tetris-game.js?v=healing-sanctuary-20261031a" defer></script>
+
+<script>
+(function(){const orb=document.getElementById('breath-orb'),lbl=document.getElementById('breath-phase-label'),tmr=document.getElementById('breath-timer'),toggleBtn=document.getElementById('breath-toggle-btn'),modeBtn=document.getElementById('breath-mode-btn'),chimeBtn=document.getElementById('breath-chime-btn');if(!orb||!toggleBtn)return;let actx=null,active=false,mode='478',timerId=null;const MODES={'478':{label:'Pace: 4-7-8 Settle',phases:[{name:'Inhale Slowly',sec:4,phase:'inhale',freq:432},{name:'Hold Gently',sec:7,phase:'hold',freq:528},{name:'Long Exhale',sec:8,phase:'exhale',freq:288}]},'55':{label:'Pace: 5.5s Coherent River',phases:[{name:'River Inhale',sec:5.5,phase:'inhale',freq:432},{name:'Ocean Exhale',sec:5.5,phase:'exhale',freq:324}]}};function ringBowl(baseFreq,dur=3.6){try{if(!actx)actx=new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume();const now=actx.currentTime;[1,1.5,2].forEach((mult,i)=>{const o=actx.createOscillator(),g=actx.createGain();o.type=i===0?'sine':'triangle';o.frequency.setValueAtTime(baseFreq*mult,now);g.gain.setValueAtTime(0.0001,now);g.gain.linearRampToValueAtTime(0.032/(i+1),now+0.08);g.gain.exponentialRampToValueAtTime(0.0001,now+dur/(i*0.4+1));o.connect(g).connect(actx.destination);o.start(now);o.stop(now+dur);});}catch(_){}}function runPhase(pIdx){if(!active)return;const seq=MODES[mode].phases,step=seq[pIdx%seq.length];orb.dataset.phase=step.phase;orb.style.setProperty('--breath-dur',step.sec+'s');lbl.textContent=step.name;ringBowl(step.freq,Math.min(3.8,step.sec*0.8));let rem=Math.ceil(step.sec);tmr.textContent=rem+'s';clearInterval(timerId);timerId=setInterval(()=>{if(!active)return clearInterval(timerId);rem-=1;if(rem>0){tmr.textContent=rem+'s';}else{clearInterval(timerId);runPhase(pIdx+1);}},1000);}function toggleBreath(){active=!active;toggleBtn.setAttribute('aria-pressed',String(active));if(active){toggleBtn.textContent='Pause Breath Flow';runPhase(0);}else{clearInterval(timerId);orb.dataset.phase='idle';lbl.textContent='Tap to Breathe';tmr.textContent=mode==='478'?'4 · 7 · 8':'5.5 · 5.5';toggleBtn.textContent='Begin Breath Flow';}}toggleBtn.addEventListener('click',toggleBreath);orb.addEventListener('click',toggleBreath);orb.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleBreath();}});modeBtn?.addEventListener('click',()=>{mode=mode==='478'?'55':'478';modeBtn.dataset.mode=mode;modeBtn.textContent=MODES[mode].label;if(active)runPhase(0);else tmr.textContent=mode==='478'?'4 · 7 · 8':'5.5 · 5.5';});chimeBtn?.addEventListener('click',()=>ringBowl(432,4.2));})();
+// YouTube Lite Facade — load iframe only on click
+document.querySelector('.yt-facade-btn')?.addEventListener('click', function() {
+  const ytId = this.dataset.ytId;
+  if (!ytId) return;
+  const showcase = this.parentElement;
+  showcase.innerHTML = '<iframe width="100%" style="aspect-ratio:16/9" src="https://www.youtube.com/embed/' + ytId + '?autoplay=1" title="STARMILK — Inside Out" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+});
+
+// Defer the large vision video until its section is actually reached.
+(function() {
+  const visionVideo = document.querySelector('.vision-player');
+  if (!visionVideo) return;
+  const source = visionVideo.dataset.starmilkSrc;
+  const visionSection = visionVideo.closest('#the-vision');
+  let loaded = false;
+  let inView = false;
+  const loadVideo = () => {
+    if (loaded || !source) return;
+    const mediaSource = document.createElement('source');
+    mediaSource.src = source;
+    mediaSource.type = 'video/mp4';
+    visionVideo.appendChild(mediaSource);
+    visionVideo.load();
+    loaded = true;
+  };
+  const playWhenReady = () => {
+    if (inView) visionVideo.play().catch(() => {});
+  };
+  visionVideo.addEventListener('canplay', playWhenReady);
+  
+  const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      inView = entry.isIntersecting;
+      if (inView) {
+        loadVideo();
+        playWhenReady();
+      } else {
+        visionVideo.pause();
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px 120px 0px' });
+  
+  videoObserver.observe(visionSection || visionVideo);
+  requestAnimationFrame(() => {
+    const rect = (visionSection || visionVideo).getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      inView = true;
+      loadVideo();
+      playWhenReady();
+    }
+  });
+})();
+</script>
+
+<script>
+// Remove any old service workers — they cause stale cache issues
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.getRegistrations().then(regs => {
+    regs.forEach(r => r.unregister());
+  });
+  caches.keys().then(names => {
+    names.forEach(n => caches.delete(n));
+  });
+}
+</script>
+
+<!-- ═══ STARMILK CHATBOT WIDGET ═══ -->
+<button class="starmilk-chat-toggle" id="starmilk-chat-toggle" aria-label="Open STARMILK guide" aria-expanded="false" aria-controls="starmilk-chat-panel" title="Open STARMILK guide">✦</button>
+<div class="starmilk-chat-panel" id="starmilk-chat-panel">
+  <div class="starmilk-chat-head">
+    <h4>STARMILK GUIDE</h4>
+    <button id="starmilk-chat-close" aria-label="Close chat">✕</button>
+  </div>
+  <div class="starmilk-chat-messages" id="starmilk-chat-messages"></div>
+  <div class="starmilk-chat-links">
+    <a href="#stream">Music</a>
+    <a href="#games">Games</a>
+    <a href="#radio">Radio</a>
+    <a href="#support">Support</a>
+    <a href="#connect">Connect</a>
+    <a href="https://patreon.com/STARMILKLABZ" target="_blank" rel="noopener">Patreon</a>
+  </div>
+  <div class="starmilk-chat-input">
+    <input type="text" id="starmilk-chat-in" placeholder="Ask about music, the river, games…" autocomplete="off" maxlength="600" />
+    <button id="starmilk-chat-send">Send</button>
+  </div>
+</div>
+<script src="starmilk-guide.js" defer></script>
+
+<!--
+  ══════════════════════════════════════════════════
+  BOTPENGUIN LIVE SUPPORT WIDGET
+
+  To activate:
+  1. Go to https://app.botpenguin.com
+  2. Create a Website Bot (or use an existing one)
+  3. Click Install > Custom Built Website
+  4. Copy your Bot ID (the alphanumeric ID in the script)
+  5. Replace BOT_ID_PLACEHOLDER below with your Bot ID
+  ══════════════════════════════════════════════════
+-->
+<script>
+(function() {
+  var BOT_ID = 'BOT_ID_PLACEHOLDER'; // ← Replace with your BotPenguin Bot ID
+  if (BOT_ID === 'BOT_ID_PLACEHOLDER') return; // Skip until real ID is added
+
+  window.botPenguinData = { chatBotId: BOT_ID };
+
+  var s = document.createElement('script');
+  s.src = 'https://cdn.botpenguin.com/website-bot.js';
+  s.defer = true;
+  s.onload = function() {
+    // Re-style the BotPenguin widget to match STARMILK aesthetic
+    // Wait for widget to render, then apply cosmic styling
+    setTimeout(function() {
+      var style = document.createElement('style');
+      style.textContent = [
+        /* Position above the radio player */
+        '#bp-web-widget-container { bottom: 5.5rem !important; right: 1.25rem !important; }',
+        /* Matte cosmic button */
+        '#bp-web-widget { border-radius: 14px !important; }',
+        '#bp-web-widget .botpenguin-widget-button {',
+        '  background: rgba(11,14,26,.94) !important;',
+        '  border: 1px solid rgba(201,148,74,.22) !important;',
+        '  box-shadow: 0 4px 20px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.05) !important;',
+        '}',
+      ].join('\n');
+      document.head.appendChild(style);
+    }, 1500);
+  };
+  document.head.appendChild(s);
+})();
+</script>
+
+<script>
+/* ── Genius Mode: Nav scrolled state + active section tracking ── */
+(function () {
+  const nav = document.getElementById('nav');
+  if (!nav) return;
+
+  // Scrolled class
+  const onScroll = () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Active section highlighting
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+  if (!sections.length || !navLinks.length) return;
+
+  // Map section IDs to which nav link to highlight
+  const sectionMap = {
+    'hero':       null,
+    'stream':     '#stream',
+    'radio':      '#stream', 'our-story': '#our-story', 'human-maps': '#human-maps', 'open-air': '#human-maps', 'the-poem': '#the-vision',
+    'the-vision': '#the-vision',
+    'inside-out': '#the-vision',
+    'orchard':    '#the-vision',
+    'river':      '#the-vision',
+    'lyrics':     '#the-vision',
+    'games':      '#games',
+    'support':    '#support',
+    'vip':        '#support',
+    'connect':    '#connect',
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const id = entry.target.id;
+      const targetHref = sectionMap[id];
+      navLinks.forEach(a => {
+        a.removeAttribute('data-active');
+        if (targetHref && a.getAttribute('href') === targetHref) {
+          a.setAttribute('data-active', 'true');
+        }
+      });
+    });
+  }, { threshold: 0.35 });
+
+  sections.forEach(s => observer.observe(s));
+})();
+</script>
+
+</body>
+</html>
