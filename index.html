@@ -28,6 +28,8 @@ h1{font-size:clamp(38px,9vw,64px)}h2{font-size:28px}h3{font-size:19px;color:var(
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;padding:12px 8px}
 nav a{padding:10px 6px;text-decoration:none;color:var(--paper);font-size:13px}
 @media(max-width:430px){nav{gap:0}nav a{padding:10px 3px}}
+.issue{display:block;width:100%;max-width:460px;height:auto;margin:8px 0 24px}
+.covers{display:flex;gap:10px;margin:34px -22px 0;padding:4px 22px 14px;overflow-x:auto;list-style:none;scroll-snap-type:x proximity;scroll-padding-left:22px}.covers li{flex:none;width:136px;scroll-snap-align:start}.covers a,.covers img{display:block;width:100%;height:auto}
 section,header{max-width:640px;margin:0 auto;padding:56px 22px}
 header{text-align:center;padding-top:24px}
 header img{width:200px;height:200px;object-fit:cover;border-radius:50%;border:2px solid var(--honey);margin-bottom:24px}
@@ -69,8 +71,8 @@ footer{text-align:center;padding:40px 22px;border-top:1px solid var(--line);colo
 </section>
 <section id="comic">
 <h2>The Whole Picture</h2>
-<p>A comic in three books: Neuroverse, Multi-Neuroverse and Neodivergence. Thirteen chapters, and every one is a song.</p>
-<a href="whole-picture.html" aria-label="Read the comic"><img src="whole-picture/cover-small.svg" width="1000" height="820" loading="lazy" style="display:block;width:100%;height:auto;margin:8px 0 24px" alt="Two black comic panels side by side. One says W, the other says HOLE. A woman in blue and a man in yellow sit back to back, with only the gap between the panels between them."></a>
+<p>Raphael Jacobs, Chief Investigator. He’s the guy on the case and the guy in the case. One comic, three books, thirteen songs.</p>
+<a href="whole-picture.html" aria-label="Read the comic"><img class="issue" src="whole-picture/s-no1.webp" width="640" height="960" loading="lazy" decoding="async" alt="The cover of Raphael Jacobs, Chief Investigator, No. 1, 25 cents. On a stage, a woman in a teal suit throws out one hand and says: I said no! Down front, a curly-haired detective in a black pinstripe suit looks out through a big brass magnifying glass, a strip of film in his fist and a little green chameleon in a red bow tie on his shoulder. The Case of the Missing First Act!"></a>
 <a class="btn" href="whole-picture.html">Read the comic</a>
 </section>
 <section id="our-story">
